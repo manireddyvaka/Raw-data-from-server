@@ -1,0 +1,51 @@
+store_id,store_name,city,state,open_date
+S1001,Bengaluru SuperStore 1,Bengaluru,Karnataka,2020-09-02
+S1002,New Delhi SuperStore 2,New Delhi,Delhi,2023-07-30
+S1003,Hyderabad SuperStore 3,Hyderabad,Telangana,2021-01-13
+S1004,Lucknow SuperStore 4,Lucknow,Uttar Pradesh,2021-07-08
+S1005,Ahmedabad SuperStore 5,Ahmedabad,Gujarat,2024-08-29
+S1006,Bengaluru SuperStore 6,Bengaluru,Karnataka,2023-07-11
+S1007,Lucknow SuperStore 7,Lucknow,Uttar Pradesh,2021-09-06
+S1008,Madurai SuperStore 8,Madurai,Tamil Nadu,2021-03-09
+S1009,Kanpur SuperStore 9,Kanpur,Uttar Pradesh,2023-08-05
+S1010,Jodhpur SuperStore 10,Jodhpur,Rajasthan,2024-10-16
+S1011,Warangal SuperStore 11,Warangal,Telangana,2022-12-03
+S1012,New Delhi SuperStore 12,New Delhi,Delhi,2023-08-16
+S1013,Kolkata SuperStore 13,Kolkata,West Bengal,2024-04-23
+S1014,Ahmedabad SuperStore 14,Ahmedabad,Gujarat,2022-10-25
+S1015,Asansol SuperStore 15,Asansol,West Bengal,2024-08-02
+S1016,Jaipur SuperStore 16,Jaipur,Rajasthan,2022-09-15
+S1017,Mangalore SuperStore 17,Mangalore,Karnataka,2023-03-09
+S1018,Thiruvananthapuram SuperStore 18,Thiruvananthapuram,Kerala,2021-08-04
+S1019,Madurai SuperStore 19,Madurai,Tamil Nadu,2024-06-09
+S1020,Pune SuperStore 20,Pune,Maharashtra,2020-06-29
+S1021,New Delhi SuperStore 21,New Delhi,Delhi,2023-07-11
+S1022,Mysuru SuperStore 22,Mysuru,Karnataka,2023-04-09
+S1023,Jodhpur SuperStore 23,Jodhpur,Rajasthan,2023-12-01
+S1024,Asansol SuperStore 24,Asansol,West Bengal,2023-08-27
+S1025,New Delhi SuperStore 25,New Delhi,Delhi,2021-05-31
+S1026,Hyderabad SuperStore 26,Hyderabad,Telangana,2023-11-30
+S1027,Jodhpur SuperStore 27,Jodhpur,Rajasthan,2023-04-26
+S1028,Lucknow SuperStore 28,Lucknow,Uttar Pradesh,2020-12-27
+S1029,Kolkata SuperStore 29,Kolkata,West Bengal,2023-07-18
+S1030,Nagpur SuperStore 30,Nagpur,Maharashtra,2022-07-31
+S1031,New Delhi SuperStore 31,New Delhi,Delhi,2023-08-24
+S1032,Thiruvananthapuram SuperStore 32,Thiruvananthapuram,Kerala,2023-08-21
+S1033,Jodhpur SuperStore 33,Jodhpur,Rajasthan,2021-03-23
+S1034,Jaipur SuperStore 34,Jaipur,Rajasthan,2023-05-06
+S1035,Hyderabad SuperStore 35,Hyderabad,Telangana,2020-08-26
+S1036,Kanpur SuperStore 36,Kanpur,Uttar Pradesh,2020-08-22
+S1037,Thiruvananthapuram SuperStore 37,Thiruvananthapuram,Kerala,2021-07-22
+S1038,Surat SuperStore 38,Surat,Gujarat,2023-08-07
+S1039,Warangal SuperStore 39,Warangal,Telangana,2024-04-26
+S1040,Mumbai SuperStore 40,Mumbai,Maharashtra,2023-12-21
+S1041,Warangal SuperStore 41,Warangal,Telangana,2021-06-26
+S1042,Mysuru SuperStore 42,Mysuru,Karnataka,2022-09-09
+S1043,Thiruvananthapuram SuperStore 43,Thiruvananthapuram,Kerala,2021-11-11
+S1044,New Delhi SuperStore 44,New Delhi,Delhi,2021-01-05
+S1045,Mangalore SuperStore 45,Mangalore,Karnataka,2021-10-26
+S1046,New Delhi SuperStore 46,New Delhi,Delhi,2024-03-15
+S1047,New Delhi SuperStore 47,New Delhi,Delhi,2023-12-11
+S1048,Jaipur SuperStore 48,Jaipur,Rajasthan,2020-10-12
+S1049,New Delhi SuperStore 49,New Delhi,Delhi,2021-12-25
+S1050,Mangalore SuperStore 50,Mangalore,Karnataka,2023-02-26

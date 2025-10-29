@@ -1,0 +1,2001 @@
+product_id,product_name,category,brand,price,launch_date
+P10001,Toys Item 1,Toys,Brand164,1903.97,2022-12-25
+P10002,Beauty Item 2,Beauty,Brand51,4756.04,2024-12-20
+P10003,Electronics Item 3,Electronics,Brand196,3673.37,2024-12-03
+P10004,Beauty Item 4,Beauty,Brand200,3013.36,2022-11-08
+P10005,Grocery Item 5,Grocery,Brand154,822.29,2024-01-05
+P10006,Home & Kitchen Item 6,Home & Kitchen,Brand5,822.17,2025-03-14
+P10007,Electronics Item 7,Electronics,Brand79,337.51,2024-06-26
+P10008,Grocery Item 8,Grocery,Brand62,4337.57,2022-08-25
+P10009,Grocery Item 9,Grocery,Brand22,3025.52,2021-09-22
+P10010,Home & Kitchen Item 10,Home & Kitchen,Brand18,3554.96,2022-11-04
+P10011,Toys Item 11,Toys,Brand33,151.89,2025-02-09
+P10012,Sports Item 12,Sports,Brand122,4851.05,2022-09-30
+P10013,Apparel Item 13,Apparel,Brand68,4170.59,2022-11-14
+P10014,Toys Item 14,Toys,Brand156,1101.08,2023-06-16
+P10015,Apparel Item 15,Apparel,Brand139,950.03,2021-09-26
+P10016,Sports Item 16,Sports,Brand52,957.85,2021-10-30
+P10017,Electronics Item 17,Electronics,Brand103,1556.0,2022-01-23
+P10018,Sports Item 18,Sports,Brand96,2647.54,2023-05-16
+P10019,Beauty Item 19,Beauty,Brand116,2188.13,2025-02-24
+P10020,Apparel Item 20,Apparel,Brand58,1491.58,2025-06-20
+P10021,Electronics Item 21,Electronics,Brand6,3078.67,2022-07-13
+P10022,Beauty Item 22,Beauty,Brand59,740.49,2022-07-12
+P10023,Apparel Item 23,Apparel,Brand2,1496.12,2025-06-06
+P10024,Sports Item 24,Sports,Brand162,1863.49,2025-07-01
+P10025,Apparel Item 25,Apparel,Brand18,2307.55,2025-08-26
+P10026,Toys Item 26,Toys,Brand85,3936.62,2025-06-06
+P10027,Beauty Item 27,Beauty,Brand61,1038.39,2024-04-07
+P10028,Sports Item 28,Sports,Brand125,2595.46,2024-08-17
+P10029,Beauty Item 29,Beauty,Brand34,2982.45,2021-10-09
+P10030,Beauty Item 30,Beauty,Brand148,279.93,2023-03-06
+P10031,Apparel Item 31,Apparel,Brand122,3057.35,2023-07-19
+P10032,Apparel Item 32,Apparel,Brand25,894.09,2025-04-14
+P10033,Sports Item 33,Sports,Brand111,372.01,2023-11-04
+P10034,Home & Kitchen Item 34,Home & Kitchen,Brand106,4746.98,2023-03-18
+P10035,Toys Item 35,Toys,Brand187,4829.88,2025-07-11
+P10036,Sports Item 36,Sports,Brand168,4051.57,2022-03-16
+P10037,Grocery Item 37,Grocery,Brand16,1557.84,2023-07-28
+P10038,Sports Item 38,Sports,Brand87,533.48,2025-03-20
+P10039,Apparel Item 39,Apparel,Brand50,3436.95,2024-10-05
+P10040,Beauty Item 40,Beauty,Brand115,2228.75,2025-01-15
+P10041,Home & Kitchen Item 41,Home & Kitchen,Brand47,654.09,2024-04-07
+P10042,Home & Kitchen Item 42,Home & Kitchen,Brand64,2501.13,2025-05-28
+P10043,Home & Kitchen Item 43,Home & Kitchen,Brand141,220.22,2025-04-12
+P10044,Grocery Item 44,Grocery,Brand167,4551.14,2022-10-18
+P10045,Toys Item 45,Toys,Brand4,1330.96,2025-04-21
+P10046,Toys Item 46,Toys,Brand61,3329.49,2024-11-23
+P10047,Home & Kitchen Item 47,Home & Kitchen,Brand125,1592.97,2023-02-17
+P10048,Apparel Item 48,Apparel,Brand103,2624.34,2025-07-01
+P10049,Apparel Item 49,Apparel,Brand98,2756.22,2025-10-25
+P10050,Home & Kitchen Item 50,Home & Kitchen,Brand68,965.03,2023-04-12
+P10051,Electronics Item 51,Electronics,Brand109,4849.44,2021-12-03
+P10052,Sports Item 52,Sports,Brand143,3886.91,2022-02-12
+P10053,Sports Item 53,Sports,Brand125,4700.52,2024-12-16
+P10054,Apparel Item 54,Apparel,Brand76,4479.4,2024-08-10
+P10055,Grocery Item 55,Grocery,Brand149,3009.6,2022-10-15
+P10056,Grocery Item 56,Grocery,Brand192,4613.28,2024-01-26
+P10057,Grocery Item 57,Grocery,Brand13,488.04,2022-07-21
+P10058,Home & Kitchen Item 58,Home & Kitchen,Brand129,1020.12,2022-11-07
+P10059,Apparel Item 59,Apparel,Brand15,273.88,2022-12-24
+P10060,Grocery Item 60,Grocery,Brand48,1660.39,2025-06-11
+P10061,Beauty Item 61,Beauty,Brand18,1973.95,2022-01-16
+P10062,Toys Item 62,Toys,Brand61,1393.18,2023-07-26
+P10063,Grocery Item 63,Grocery,Brand146,4152.25,2024-06-12
+P10064,Beauty Item 64,Beauty,Brand153,1815.93,2025-08-09
+P10065,Beauty Item 65,Beauty,Brand21,1440.63,2023-06-24
+P10066,Sports Item 66,Sports,Brand150,2736.35,2022-08-29
+P10067,Beauty Item 67,Beauty,Brand81,747.57,2024-05-13
+P10068,Apparel Item 68,Apparel,Brand172,4020.88,2021-10-24
+P10069,Electronics Item 69,Electronics,Brand62,419.03,2024-05-04
+P10070,Home & Kitchen Item 70,Home & Kitchen,Brand34,4935.09,2022-01-23
+P10071,Sports Item 71,Sports,Brand77,3872.61,2023-04-07
+P10072,Electronics Item 72,Electronics,Brand193,1033.64,2025-06-03
+P10073,Grocery Item 73,Grocery,Brand118,77.33,2022-05-06
+P10074,Beauty Item 74,Beauty,Brand26,4086.53,2025-06-01
+P10075,Beauty Item 75,Beauty,Brand55,3548.94,2022-12-28
+P10076,Electronics Item 76,Electronics,Brand34,3658.59,2023-11-15
+P10077,Grocery Item 77,Grocery,Brand63,3867.79,2023-10-04
+P10078,Electronics Item 78,Electronics,Brand41,416.52,2023-05-16
+P10079,Toys Item 79,Toys,Brand140,1824.41,2021-11-19
+P10080,Electronics Item 80,Electronics,Brand157,623.55,2022-02-28
+P10081,Beauty Item 81,Beauty,Brand3,4322.36,2022-01-31
+P10082,Toys Item 82,Toys,Brand142,3135.33,2024-02-24
+P10083,Sports Item 83,Sports,Brand27,1687.95,2025-01-27
+P10084,Electronics Item 84,Electronics,Brand30,364.61,2025-03-24
+P10085,Sports Item 85,Sports,Brand142,1589.36,2024-12-15
+P10086,Electronics Item 86,Electronics,Brand73,1659.66,2022-06-09
+P10087,Apparel Item 87,Apparel,Brand184,3661.55,2023-11-27
+P10088,Apparel Item 88,Apparel,Brand176,3205.91,2022-04-10
+P10089,Toys Item 89,Toys,Brand68,4441.7,2022-12-29
+P10090,Home & Kitchen Item 90,Home & Kitchen,Brand65,2387.46,2025-07-17
+P10091,Grocery Item 91,Grocery,Brand163,641.99,2023-06-15
+P10092,Toys Item 92,Toys,Brand71,3580.56,2025-07-31
+P10093,Grocery Item 93,Grocery,Brand86,3815.89,2025-02-04
+P10094,Sports Item 94,Sports,Brand68,2828.32,2024-12-03
+P10095,Sports Item 95,Sports,Brand114,3866.29,2022-09-26
+P10096,Sports Item 96,Sports,Brand110,2494.29,2022-09-07
+P10097,Grocery Item 97,Grocery,Brand29,2637.53,2025-05-28
+P10098,Sports Item 98,Sports,Brand39,2166.33,2022-10-08
+P10099,Grocery Item 99,Grocery,Brand95,175.82,2022-07-25
+P10100,Beauty Item 100,Beauty,Brand38,584.06,2023-06-02
+P10101,Apparel Item 101,Apparel,Brand11,205.57,2024-02-06
+P10102,Electronics Item 102,Electronics,Brand11,3200.23,2023-10-28
+P10103,Apparel Item 103,Apparel,Brand175,1606.06,2024-06-05
+P10104,Sports Item 104,Sports,Brand27,2567.42,2023-11-05
+P10105,Toys Item 105,Toys,Brand144,4542.45,2023-07-20
+P10106,Beauty Item 106,Beauty,Brand192,1284.0,2024-12-17
+P10107,Apparel Item 107,Apparel,Brand42,2081.4,2024-11-01
+P10108,Home & Kitchen Item 108,Home & Kitchen,Brand7,3789.98,2024-10-27
+P10109,Sports Item 109,Sports,Brand86,1182.55,2023-07-09
+P10110,Toys Item 110,Toys,Brand172,431.05,2024-06-08
+P10111,Electronics Item 111,Electronics,Brand41,1484.27,2021-11-23
+P10112,Grocery Item 112,Grocery,Brand98,848.05,2025-08-11
+P10113,Toys Item 113,Toys,Brand121,4652.0,2024-07-31
+P10114,Apparel Item 114,Apparel,Brand118,4050.2,2023-11-13
+P10115,Electronics Item 115,Electronics,Brand59,3185.35,2024-07-30
+P10116,Grocery Item 116,Grocery,Brand169,4363.73,2024-09-29
+P10117,Home & Kitchen Item 117,Home & Kitchen,Brand85,4028.18,2024-04-07
+P10118,Toys Item 118,Toys,Brand18,973.52,2024-04-06
+P10119,Electronics Item 119,Electronics,Brand165,4468.17,2022-12-21
+P10120,Home & Kitchen Item 120,Home & Kitchen,Brand174,2719.74,2022-10-27
+P10121,Electronics Item 121,Electronics,Brand8,4046.83,2025-03-07
+P10122,Electronics Item 122,Electronics,Brand46,4485.65,2022-07-28
+P10123,Electronics Item 123,Electronics,Brand10,1624.12,2025-03-21
+P10124,Beauty Item 124,Beauty,Brand112,594.76,2023-11-22
+P10125,Sports Item 125,Sports,Brand81,1178.28,2023-05-20
+P10126,Beauty Item 126,Beauty,Brand131,2164.18,2025-03-07
+P10127,Home & Kitchen Item 127,Home & Kitchen,Brand148,4099.17,2024-10-05
+P10128,Electronics Item 128,Electronics,Brand12,4310.62,2021-11-08
+P10129,Home & Kitchen Item 129,Home & Kitchen,Brand1,84.41,2022-11-30
+P10130,Toys Item 130,Toys,Brand138,2578.2,2021-12-23
+P10131,Sports Item 131,Sports,Brand190,2116.18,2022-01-25
+P10132,Apparel Item 132,Apparel,Brand94,1149.43,2023-05-30
+P10133,Grocery Item 133,Grocery,Brand171,643.33,2023-12-23
+P10134,Beauty Item 134,Beauty,Brand81,1721.2,2022-02-09
+P10135,Toys Item 135,Toys,Brand32,4717.4,2021-10-16
+P10136,Electronics Item 136,Electronics,Brand130,1649.85,2024-02-04
+P10137,Sports Item 137,Sports,Brand105,2618.01,2023-12-31
+P10138,Home & Kitchen Item 138,Home & Kitchen,Brand179,3529.94,2024-03-03
+P10139,Beauty Item 139,Beauty,Brand33,1849.97,2024-10-02
+P10140,Home & Kitchen Item 140,Home & Kitchen,Brand171,4860.32,2023-09-14
+P10141,Sports Item 141,Sports,Brand192,4814.11,2024-11-07
+P10142,Beauty Item 142,Beauty,Brand146,1296.32,2024-02-21
+P10143,Home & Kitchen Item 143,Home & Kitchen,Brand141,2511.38,2025-10-29
+P10144,Electronics Item 144,Electronics,Brand74,1539.35,2024-08-25
+P10145,Home & Kitchen Item 145,Home & Kitchen,Brand149,1459.96,2022-06-05
+P10146,Sports Item 146,Sports,Brand83,232.59,2023-03-22
+P10147,Home & Kitchen Item 147,Home & Kitchen,Brand114,3067.34,2022-01-15
+P10148,Apparel Item 148,Apparel,Brand131,2538.26,2023-03-05
+P10149,Toys Item 149,Toys,Brand189,304.82,2024-11-16
+P10150,Sports Item 150,Sports,Brand22,1429.3,2024-03-27
+P10151,Beauty Item 151,Beauty,Brand170,4545.92,2022-04-12
+P10152,Beauty Item 152,Beauty,Brand86,1235.83,2025-04-21
+P10153,Toys Item 153,Toys,Brand193,767.23,2024-07-05
+P10154,Sports Item 154,Sports,Brand80,2472.79,2024-07-26
+P10155,Toys Item 155,Toys,Brand51,4928.97,2025-01-01
+P10156,Grocery Item 156,Grocery,Brand12,1248.17,2024-06-15
+P10157,Home & Kitchen Item 157,Home & Kitchen,Brand157,3377.07,2025-06-02
+P10158,Home & Kitchen Item 158,Home & Kitchen,Brand107,3820.02,2022-04-19
+P10159,Beauty Item 159,Beauty,Brand50,1226.31,2021-10-19
+P10160,Sports Item 160,Sports,Brand99,3654.67,2023-01-21
+P10161,Home & Kitchen Item 161,Home & Kitchen,Brand63,1870.53,2024-12-31
+P10162,Sports Item 162,Sports,Brand177,3179.91,2025-10-18
+P10163,Toys Item 163,Toys,Brand198,3185.97,2025-03-25
+P10164,Toys Item 164,Toys,Brand109,2702.08,2024-08-07
+P10165,Apparel Item 165,Apparel,Brand179,496.93,2022-12-04
+P10166,Home & Kitchen Item 166,Home & Kitchen,Brand13,4184.75,2022-09-14
+P10167,Apparel Item 167,Apparel,Brand32,1637.86,2023-04-09
+P10168,Apparel Item 168,Apparel,Brand119,973.27,2022-01-31
+P10169,Beauty Item 169,Beauty,Brand144,251.84,2022-06-28
+P10170,Electronics Item 170,Electronics,Brand194,2974.92,2023-05-07
+P10171,Beauty Item 171,Beauty,Brand185,3403.94,2022-12-31
+P10172,Home & Kitchen Item 172,Home & Kitchen,Brand141,132.11,2023-04-30
+P10173,Apparel Item 173,Apparel,Brand191,2584.86,2023-03-02
+P10174,Home & Kitchen Item 174,Home & Kitchen,Brand67,1171.15,2024-06-10
+P10175,Toys Item 175,Toys,Brand164,3243.61,2024-04-10
+P10176,Toys Item 176,Toys,Brand200,913.11,2022-11-27
+P10177,Home & Kitchen Item 177,Home & Kitchen,Brand161,3470.14,2024-06-27
+P10178,Electronics Item 178,Electronics,Brand113,1964.34,2025-05-24
+P10179,Sports Item 179,Sports,Brand74,4686.81,2024-07-06
+P10180,Electronics Item 180,Electronics,Brand86,730.73,2024-01-14
+P10181,Beauty Item 181,Beauty,Brand21,1738.28,2025-01-19
+P10182,Apparel Item 182,Apparel,Brand60,611.69,2023-09-06
+P10183,Sports Item 183,Sports,Brand40,4627.23,2021-11-13
+P10184,Apparel Item 184,Apparel,Brand17,4392.83,2023-07-03
+P10185,Home & Kitchen Item 185,Home & Kitchen,Brand85,1326.81,2022-10-14
+P10186,Home & Kitchen Item 186,Home & Kitchen,Brand107,3316.92,2025-06-24
+P10187,Apparel Item 187,Apparel,Brand108,4095.25,2023-08-24
+P10188,Toys Item 188,Toys,Brand150,2798.24,2021-12-05
+P10189,Grocery Item 189,Grocery,Brand196,2671.77,2022-08-07
+P10190,Home & Kitchen Item 190,Home & Kitchen,Brand123,1247.17,2025-10-17
+P10191,Electronics Item 191,Electronics,Brand77,510.86,2023-08-23
+P10192,Toys Item 192,Toys,Brand108,4491.22,2022-10-23
+P10193,Sports Item 193,Sports,Brand189,4507.07,2022-10-07
+P10194,Toys Item 194,Toys,Brand155,3183.85,2024-08-04
+P10195,Home & Kitchen Item 195,Home & Kitchen,Brand57,1728.2,2024-04-19
+P10196,Home & Kitchen Item 196,Home & Kitchen,Brand125,1778.59,2025-08-31
+P10197,Home & Kitchen Item 197,Home & Kitchen,Brand87,3643.48,2022-01-29
+P10198,Sports Item 198,Sports,Brand104,4490.7,2021-10-07
+P10199,Apparel Item 199,Apparel,Brand120,4441.08,2025-02-10
+P10200,Beauty Item 200,Beauty,Brand137,3910.38,2025-09-04
+P10201,Home & Kitchen Item 201,Home & Kitchen,Brand152,3228.06,2022-08-31
+P10202,Sports Item 202,Sports,Brand7,466.49,2025-05-11
+P10203,Sports Item 203,Sports,Brand110,850.06,2025-01-25
+P10204,Toys Item 204,Toys,Brand119,4497.84,2024-10-22
+P10205,Grocery Item 205,Grocery,Brand67,3051.82,2023-09-14
+P10206,Electronics Item 206,Electronics,Brand55,95.53,2023-04-12
+P10207,Electronics Item 207,Electronics,Brand87,552.28,2023-09-14
+P10208,Electronics Item 208,Electronics,Brand193,3334.33,2023-06-19
+P10209,Electronics Item 209,Electronics,Brand21,75.05,2023-03-11
+P10210,Grocery Item 210,Grocery,Brand192,846.0,2022-10-21
+P10211,Grocery Item 211,Grocery,Brand90,2766.23,2024-07-27
+P10212,Sports Item 212,Sports,Brand18,3474.88,2022-03-05
+P10213,Grocery Item 213,Grocery,Brand194,3277.21,2025-08-27
+P10214,Apparel Item 214,Apparel,Brand52,1160.13,2025-09-18
+P10215,Beauty Item 215,Beauty,Brand40,3575.29,2024-06-28
+P10216,Apparel Item 216,Apparel,Brand122,1224.38,2022-01-27
+P10217,Grocery Item 217,Grocery,Brand145,1660.73,2024-08-09
+P10218,Home & Kitchen Item 218,Home & Kitchen,Brand180,3745.13,2024-05-23
+P10219,Toys Item 219,Toys,Brand95,3265.68,2024-11-20
+P10220,Beauty Item 220,Beauty,Brand156,4253.66,2021-10-19
+P10221,Grocery Item 221,Grocery,Brand200,3305.18,2024-11-28
+P10222,Electronics Item 222,Electronics,Brand28,2863.13,2022-08-01
+P10223,Grocery Item 223,Grocery,Brand80,513.69,2022-08-07
+P10224,Sports Item 224,Sports,Brand97,1870.19,2023-08-09
+P10225,Sports Item 225,Sports,Brand51,1362.75,2025-05-27
+P10226,Beauty Item 226,Beauty,Brand177,1257.75,2022-04-24
+P10227,Apparel Item 227,Apparel,Brand27,4866.4,2021-12-02
+P10228,Toys Item 228,Toys,Brand78,1995.83,2021-12-28
+P10229,Beauty Item 229,Beauty,Brand31,4465.63,2022-08-27
+P10230,Toys Item 230,Toys,Brand11,3174.14,2023-11-18
+P10231,Beauty Item 231,Beauty,Brand110,3984.32,2022-02-13
+P10232,Electronics Item 232,Electronics,Brand18,2538.05,2022-12-28
+P10233,Sports Item 233,Sports,Brand88,2905.67,2025-10-04
+P10234,Toys Item 234,Toys,Brand108,2487.96,2023-01-30
+P10235,Grocery Item 235,Grocery,Brand111,1016.45,2023-10-19
+P10236,Sports Item 236,Sports,Brand118,3626.14,2021-11-11
+P10237,Apparel Item 237,Apparel,Brand112,1439.82,2024-11-03
+P10238,Sports Item 238,Sports,Brand134,170.36,2022-03-07
+P10239,Electronics Item 239,Electronics,Brand158,3245.09,2022-10-23
+P10240,Toys Item 240,Toys,Brand124,926.7,2023-03-22
+P10241,Home & Kitchen Item 241,Home & Kitchen,Brand188,4705.27,2022-07-04
+P10242,Electronics Item 242,Electronics,Brand83,4771.95,2024-06-14
+P10243,Toys Item 243,Toys,Brand23,4578.58,2024-04-06
+P10244,Home & Kitchen Item 244,Home & Kitchen,Brand63,1882.29,2023-03-23
+P10245,Beauty Item 245,Beauty,Brand157,126.51,2022-01-30
+P10246,Home & Kitchen Item 246,Home & Kitchen,Brand87,4645.18,2025-09-01
+P10247,Home & Kitchen Item 247,Home & Kitchen,Brand84,2169.51,2024-10-22
+P10248,Home & Kitchen Item 248,Home & Kitchen,Brand55,4834.94,2023-11-03
+P10249,Toys Item 249,Toys,Brand67,4819.92,2023-12-02
+P10250,Electronics Item 250,Electronics,Brand153,4272.4,2021-11-23
+P10251,Electronics Item 251,Electronics,Brand143,1507.52,2025-10-09
+P10252,Beauty Item 252,Beauty,Brand49,1956.23,2025-05-07
+P10253,Apparel Item 253,Apparel,Brand185,4263.13,2023-07-20
+P10254,Home & Kitchen Item 254,Home & Kitchen,Brand143,1618.76,2024-06-24
+P10255,Sports Item 255,Sports,Brand122,888.99,2022-03-17
+P10256,Sports Item 256,Sports,Brand126,2806.17,2023-04-26
+P10257,Toys Item 257,Toys,Brand5,4683.97,2025-04-22
+P10258,Electronics Item 258,Electronics,Brand57,3495.35,2023-07-24
+P10259,Sports Item 259,Sports,Brand63,2871.8,2024-02-10
+P10260,Sports Item 260,Sports,Brand149,531.02,2023-10-05
+P10261,Home & Kitchen Item 261,Home & Kitchen,Brand142,3094.29,2022-11-07
+P10262,Electronics Item 262,Electronics,Brand109,4950.77,2022-09-28
+P10263,Electronics Item 263,Electronics,Brand91,743.42,2021-11-20
+P10264,Home & Kitchen Item 264,Home & Kitchen,Brand70,2615.73,2024-02-10
+P10265,Electronics Item 265,Electronics,Brand60,4393.0,2025-02-24
+P10266,Sports Item 266,Sports,Brand50,3716.8,2024-01-22
+P10267,Grocery Item 267,Grocery,Brand191,3500.23,2022-10-28
+P10268,Toys Item 268,Toys,Brand177,3527.3,2024-10-15
+P10269,Apparel Item 269,Apparel,Brand56,1829.48,2023-02-11
+P10270,Electronics Item 270,Electronics,Brand186,1503.28,2022-07-10
+P10271,Toys Item 271,Toys,Brand135,4056.34,2022-06-25
+P10272,Electronics Item 272,Electronics,Brand26,4060.06,2024-09-27
+P10273,Electronics Item 273,Electronics,Brand59,4342.01,2023-10-21
+P10274,Apparel Item 274,Apparel,Brand78,4570.54,2025-10-01
+P10275,Sports Item 275,Sports,Brand137,2581.14,2025-02-12
+P10276,Electronics Item 276,Electronics,Brand12,2532.51,2025-07-10
+P10277,Beauty Item 277,Beauty,Brand75,4001.56,2021-12-01
+P10278,Apparel Item 278,Apparel,Brand164,3267.32,2023-01-28
+P10279,Grocery Item 279,Grocery,Brand4,3524.74,2022-08-11
+P10280,Electronics Item 280,Electronics,Brand121,3989.17,2023-02-22
+P10281,Home & Kitchen Item 281,Home & Kitchen,Brand88,4455.53,2024-10-17
+P10282,Grocery Item 282,Grocery,Brand65,1723.08,2023-02-24
+P10283,Grocery Item 283,Grocery,Brand17,1909.14,2023-08-01
+P10284,Home & Kitchen Item 284,Home & Kitchen,Brand19,515.21,2022-08-05
+P10285,Sports Item 285,Sports,Brand176,2912.49,2025-07-12
+P10286,Apparel Item 286,Apparel,Brand39,227.91,2022-09-03
+P10287,Electronics Item 287,Electronics,Brand22,2354.71,2024-06-08
+P10288,Grocery Item 288,Grocery,Brand143,2736.09,2023-06-30
+P10289,Beauty Item 289,Beauty,Brand153,1468.38,2022-05-12
+P10290,Apparel Item 290,Apparel,Brand199,2974.62,2022-11-24
+P10291,Home & Kitchen Item 291,Home & Kitchen,Brand116,200.98,2023-05-07
+P10292,Electronics Item 292,Electronics,Brand151,234.87,2023-06-04
+P10293,Electronics Item 293,Electronics,Brand146,4121.87,2022-05-07
+P10294,Grocery Item 294,Grocery,Brand157,1832.94,2025-04-09
+P10295,Toys Item 295,Toys,Brand54,678.95,2022-04-27
+P10296,Apparel Item 296,Apparel,Brand68,2635.1,2022-02-15
+P10297,Grocery Item 297,Grocery,Brand41,3861.47,2024-06-25
+P10298,Apparel Item 298,Apparel,Brand142,1118.31,2025-05-29
+P10299,Apparel Item 299,Apparel,Brand1,3133.31,2023-07-16
+P10300,Home & Kitchen Item 300,Home & Kitchen,Brand177,472.47,2022-07-01
+P10301,Home & Kitchen Item 301,Home & Kitchen,Brand75,305.82,2025-08-24
+P10302,Apparel Item 302,Apparel,Brand74,2680.21,2021-11-12
+P10303,Electronics Item 303,Electronics,Brand180,2726.14,2023-04-14
+P10304,Grocery Item 304,Grocery,Brand176,3205.28,2024-07-08
+P10305,Electronics Item 305,Electronics,Brand161,3644.15,2022-07-10
+P10306,Sports Item 306,Sports,Brand51,4880.47,2023-06-12
+P10307,Grocery Item 307,Grocery,Brand140,2605.69,2024-07-26
+P10308,Sports Item 308,Sports,Brand39,1648.63,2024-05-03
+P10309,Toys Item 309,Toys,Brand37,3986.17,2025-06-05
+P10310,Grocery Item 310,Grocery,Brand43,1390.62,2024-02-08
+P10311,Beauty Item 311,Beauty,Brand192,2222.91,2022-08-21
+P10312,Electronics Item 312,Electronics,Brand113,438.36,2025-02-17
+P10313,Home & Kitchen Item 313,Home & Kitchen,Brand177,175.49,2024-02-15
+P10314,Sports Item 314,Sports,Brand104,4815.11,2024-04-20
+P10315,Beauty Item 315,Beauty,Brand139,4188.1,2023-01-22
+P10316,Home & Kitchen Item 316,Home & Kitchen,Brand21,3495.07,2022-06-23
+P10317,Grocery Item 317,Grocery,Brand111,2074.32,2024-01-08
+P10318,Beauty Item 318,Beauty,Brand65,907.81,2025-09-07
+P10319,Grocery Item 319,Grocery,Brand59,824.36,2022-01-18
+P10320,Toys Item 320,Toys,Brand148,1288.7,2022-07-15
+P10321,Grocery Item 321,Grocery,Brand196,2768.67,2022-01-22
+P10322,Toys Item 322,Toys,Brand69,3587.25,2022-08-06
+P10323,Grocery Item 323,Grocery,Brand196,3317.98,2024-11-05
+P10324,Home & Kitchen Item 324,Home & Kitchen,Brand133,1435.67,2022-03-05
+P10325,Home & Kitchen Item 325,Home & Kitchen,Brand72,4776.58,2024-10-23
+P10326,Beauty Item 326,Beauty,Brand112,3702.59,2022-04-08
+P10327,Toys Item 327,Toys,Brand126,2794.05,2025-04-26
+P10328,Home & Kitchen Item 328,Home & Kitchen,Brand90,3078.02,2023-07-16
+P10329,Electronics Item 329,Electronics,Brand83,2127.02,2022-01-26
+P10330,Grocery Item 330,Grocery,Brand42,1276.27,2023-12-24
+P10331,Home & Kitchen Item 331,Home & Kitchen,Brand178,1812.06,2023-01-19
+P10332,Electronics Item 332,Electronics,Brand170,3801.34,2023-08-01
+P10333,Toys Item 333,Toys,Brand195,121.25,2022-09-29
+P10334,Grocery Item 334,Grocery,Brand117,624.56,2025-05-02
+P10335,Electronics Item 335,Electronics,Brand65,277.71,2024-01-06
+P10336,Grocery Item 336,Grocery,Brand198,251.61,2023-07-25
+P10337,Toys Item 337,Toys,Brand132,4284.53,2025-10-27
+P10338,Sports Item 338,Sports,Brand139,3533.11,2023-03-28
+P10339,Home & Kitchen Item 339,Home & Kitchen,Brand14,2397.16,2024-10-10
+P10340,Beauty Item 340,Beauty,Brand93,534.28,2022-05-03
+P10341,Toys Item 341,Toys,Brand128,2483.5,2022-04-28
+P10342,Home & Kitchen Item 342,Home & Kitchen,Brand195,2393.69,2025-07-16
+P10343,Apparel Item 343,Apparel,Brand69,907.35,2022-10-01
+P10344,Apparel Item 344,Apparel,Brand74,2197.57,2023-05-16
+P10345,Sports Item 345,Sports,Brand125,2022.6,2025-02-23
+P10346,Grocery Item 346,Grocery,Brand162,3098.46,2022-06-01
+P10347,Toys Item 347,Toys,Brand62,3193.71,2021-11-06
+P10348,Apparel Item 348,Apparel,Brand80,274.25,2022-09-27
+P10349,Grocery Item 349,Grocery,Brand142,1904.33,2023-07-17
+P10350,Grocery Item 350,Grocery,Brand58,3148.01,2025-03-11
+P10351,Home & Kitchen Item 351,Home & Kitchen,Brand31,2540.52,2022-03-13
+P10352,Toys Item 352,Toys,Brand40,4289.62,2023-01-13
+P10353,Sports Item 353,Sports,Brand75,3310.53,2022-12-22
+P10354,Sports Item 354,Sports,Brand70,856.53,2023-07-02
+P10355,Toys Item 355,Toys,Brand124,399.32,2023-03-07
+P10356,Apparel Item 356,Apparel,Brand117,3229.98,2022-09-27
+P10357,Apparel Item 357,Apparel,Brand99,181.23,2024-10-04
+P10358,Beauty Item 358,Beauty,Brand131,2949.59,2025-01-23
+P10359,Toys Item 359,Toys,Brand18,4704.14,2024-04-12
+P10360,Toys Item 360,Toys,Brand107,2898.6,2023-12-03
+P10361,Toys Item 361,Toys,Brand130,1971.44,2024-04-30
+P10362,Toys Item 362,Toys,Brand1,3234.28,2024-03-29
+P10363,Sports Item 363,Sports,Brand77,2318.35,2022-07-15
+P10364,Beauty Item 364,Beauty,Brand169,2750.8,2023-01-31
+P10365,Toys Item 365,Toys,Brand39,4710.25,2023-04-29
+P10366,Beauty Item 366,Beauty,Brand124,1961.21,2023-11-23
+P10367,Electronics Item 367,Electronics,Brand142,4807.89,2022-10-13
+P10368,Home & Kitchen Item 368,Home & Kitchen,Brand117,4531.49,2024-01-09
+P10369,Toys Item 369,Toys,Brand49,1019.17,2021-12-01
+P10370,Apparel Item 370,Apparel,Brand147,393.34,2023-09-06
+P10371,Apparel Item 371,Apparel,Brand199,548.85,2023-07-11
+P10372,Grocery Item 372,Grocery,Brand82,140.2,2023-03-06
+P10373,Sports Item 373,Sports,Brand98,517.49,2023-08-31
+P10374,Sports Item 374,Sports,Brand167,3430.88,2024-12-22
+P10375,Home & Kitchen Item 375,Home & Kitchen,Brand10,402.38,2025-02-13
+P10376,Beauty Item 376,Beauty,Brand152,1628.93,2023-12-20
+P10377,Toys Item 377,Toys,Brand26,4232.13,2023-05-12
+P10378,Grocery Item 378,Grocery,Brand135,165.2,2023-04-08
+P10379,Grocery Item 379,Grocery,Brand185,4081.62,2025-01-07
+P10380,Home & Kitchen Item 380,Home & Kitchen,Brand168,1445.18,2024-12-17
+P10381,Grocery Item 381,Grocery,Brand121,634.92,2024-05-05
+P10382,Electronics Item 382,Electronics,Brand160,3498.85,2021-12-11
+P10383,Home & Kitchen Item 383,Home & Kitchen,Brand167,3163.27,2025-05-18
+P10384,Toys Item 384,Toys,Brand85,4393.49,2022-01-17
+P10385,Toys Item 385,Toys,Brand137,3688.6,2023-09-12
+P10386,Electronics Item 386,Electronics,Brand161,4027.23,2021-10-19
+P10387,Toys Item 387,Toys,Brand125,1446.07,2022-10-17
+P10388,Grocery Item 388,Grocery,Brand159,928.33,2025-06-11
+P10389,Apparel Item 389,Apparel,Brand162,3765.54,2021-12-28
+P10390,Electronics Item 390,Electronics,Brand59,4043.83,2025-04-27
+P10391,Home & Kitchen Item 391,Home & Kitchen,Brand26,4953.0,2022-04-11
+P10392,Sports Item 392,Sports,Brand26,2092.46,2023-05-05
+P10393,Apparel Item 393,Apparel,Brand178,1891.49,2024-02-24
+P10394,Grocery Item 394,Grocery,Brand12,3893.24,2024-01-04
+P10395,Toys Item 395,Toys,Brand15,1736.98,2024-03-08
+P10396,Electronics Item 396,Electronics,Brand96,4657.25,2023-05-31
+P10397,Apparel Item 397,Apparel,Brand63,4299.14,2022-11-07
+P10398,Home & Kitchen Item 398,Home & Kitchen,Brand145,2173.52,2022-01-02
+P10399,Toys Item 399,Toys,Brand47,3766.81,2024-11-15
+P10400,Apparel Item 400,Apparel,Brand21,3784.99,2022-05-30
+P10401,Toys Item 401,Toys,Brand98,560.46,2022-05-09
+P10402,Sports Item 402,Sports,Brand62,4517.64,2023-01-14
+P10403,Beauty Item 403,Beauty,Brand37,2551.0,2024-07-11
+P10404,Home & Kitchen Item 404,Home & Kitchen,Brand164,4140.96,2024-05-27
+P10405,Home & Kitchen Item 405,Home & Kitchen,Brand66,1634.25,2022-02-02
+P10406,Grocery Item 406,Grocery,Brand120,4482.84,2024-03-19
+P10407,Sports Item 407,Sports,Brand140,1976.55,2024-12-10
+P10408,Grocery Item 408,Grocery,Brand114,103.65,2023-11-22
+P10409,Beauty Item 409,Beauty,Brand77,4531.64,2022-03-31
+P10410,Home & Kitchen Item 410,Home & Kitchen,Brand177,501.87,2024-06-04
+P10411,Home & Kitchen Item 411,Home & Kitchen,Brand78,1630.6,2024-09-17
+P10412,Home & Kitchen Item 412,Home & Kitchen,Brand124,4752.81,2025-03-25
+P10413,Apparel Item 413,Apparel,Brand98,4755.51,2022-08-15
+P10414,Electronics Item 414,Electronics,Brand148,2888.52,2024-03-03
+P10415,Sports Item 415,Sports,Brand76,3177.59,2025-09-15
+P10416,Toys Item 416,Toys,Brand169,2269.81,2023-08-11
+P10417,Electronics Item 417,Electronics,Brand3,1501.39,2022-08-27
+P10418,Toys Item 418,Toys,Brand176,1676.89,2025-07-21
+P10419,Beauty Item 419,Beauty,Brand191,3378.97,2023-01-16
+P10420,Toys Item 420,Toys,Brand74,3774.25,2024-07-15
+P10421,Beauty Item 421,Beauty,Brand91,3968.32,2024-08-07
+P10422,Sports Item 422,Sports,Brand49,3958.61,2022-05-07
+P10423,Electronics Item 423,Electronics,Brand174,501.47,2021-10-14
+P10424,Toys Item 424,Toys,Brand169,2497.38,2022-01-04
+P10425,Toys Item 425,Toys,Brand36,334.92,2022-04-22
+P10426,Grocery Item 426,Grocery,Brand161,2770.17,2022-03-16
+P10427,Grocery Item 427,Grocery,Brand80,2235.58,2023-05-11
+P10428,Grocery Item 428,Grocery,Brand149,4444.14,2023-10-13
+P10429,Sports Item 429,Sports,Brand34,1787.03,2025-04-28
+P10430,Electronics Item 430,Electronics,Brand84,629.48,2023-07-02
+P10431,Apparel Item 431,Apparel,Brand52,757.81,2025-02-01
+P10432,Toys Item 432,Toys,Brand139,3819.48,2023-10-11
+P10433,Beauty Item 433,Beauty,Brand129,3110.18,2024-04-19
+P10434,Toys Item 434,Toys,Brand43,550.56,2024-05-21
+P10435,Toys Item 435,Toys,Brand124,466.33,2024-03-04
+P10436,Sports Item 436,Sports,Brand87,3519.8,2025-03-08
+P10437,Home & Kitchen Item 437,Home & Kitchen,Brand20,410.18,2025-01-14
+P10438,Toys Item 438,Toys,Brand58,4118.21,2022-01-13
+P10439,Sports Item 439,Sports,Brand173,3545.9,2023-08-08
+P10440,Toys Item 440,Toys,Brand143,452.68,2023-10-11
+P10441,Grocery Item 441,Grocery,Brand102,469.95,2025-10-01
+P10442,Electronics Item 442,Electronics,Brand138,4933.87,2025-02-18
+P10443,Home & Kitchen Item 443,Home & Kitchen,Brand95,1902.64,2022-01-21
+P10444,Sports Item 444,Sports,Brand173,1884.68,2024-05-11
+P10445,Beauty Item 445,Beauty,Brand98,4073.36,2022-04-01
+P10446,Electronics Item 446,Electronics,Brand28,4738.88,2022-01-16
+P10447,Apparel Item 447,Apparel,Brand121,4930.71,2025-09-08
+P10448,Beauty Item 448,Beauty,Brand144,3779.22,2023-12-28
+P10449,Beauty Item 449,Beauty,Brand57,1912.48,2022-03-13
+P10450,Grocery Item 450,Grocery,Brand163,463.33,2023-03-24
+P10451,Sports Item 451,Sports,Brand78,3896.88,2022-03-10
+P10452,Home & Kitchen Item 452,Home & Kitchen,Brand30,2814.1,2025-01-16
+P10453,Grocery Item 453,Grocery,Brand10,2149.9,2024-02-14
+P10454,Home & Kitchen Item 454,Home & Kitchen,Brand30,4536.45,2025-04-13
+P10455,Apparel Item 455,Apparel,Brand138,600.43,2025-01-25
+P10456,Home & Kitchen Item 456,Home & Kitchen,Brand117,2488.49,2023-10-01
+P10457,Sports Item 457,Sports,Brand191,106.2,2021-12-03
+P10458,Beauty Item 458,Beauty,Brand108,2369.87,2022-07-15
+P10459,Sports Item 459,Sports,Brand187,328.7,2024-12-17
+P10460,Home & Kitchen Item 460,Home & Kitchen,Brand168,638.15,2025-04-10
+P10461,Toys Item 461,Toys,Brand126,631.75,2022-05-18
+P10462,Home & Kitchen Item 462,Home & Kitchen,Brand72,3263.59,2025-08-23
+P10463,Sports Item 463,Sports,Brand95,3742.92,2024-08-11
+P10464,Home & Kitchen Item 464,Home & Kitchen,Brand114,2937.68,2024-07-03
+P10465,Toys Item 465,Toys,Brand93,4812.75,2025-04-09
+P10466,Sports Item 466,Sports,Brand95,1905.61,2022-10-10
+P10467,Sports Item 467,Sports,Brand92,1464.27,2025-06-27
+P10468,Home & Kitchen Item 468,Home & Kitchen,Brand71,4349.57,2024-10-06
+P10469,Grocery Item 469,Grocery,Brand117,1156.8,2025-04-25
+P10470,Sports Item 470,Sports,Brand55,4817.95,2022-03-25
+P10471,Sports Item 471,Sports,Brand153,110.16,2025-09-16
+P10472,Grocery Item 472,Grocery,Brand86,4850.9,2024-06-18
+P10473,Apparel Item 473,Apparel,Brand145,263.64,2024-09-04
+P10474,Grocery Item 474,Grocery,Brand196,4461.16,2022-09-20
+P10475,Apparel Item 475,Apparel,Brand151,2662.12,2024-08-13
+P10476,Toys Item 476,Toys,Brand60,4965.18,2023-12-27
+P10477,Toys Item 477,Toys,Brand38,415.29,2022-06-27
+P10478,Grocery Item 478,Grocery,Brand71,2791.58,2025-01-06
+P10479,Apparel Item 479,Apparel,Brand139,4848.05,2024-06-03
+P10480,Toys Item 480,Toys,Brand45,2639.33,2025-03-18
+P10481,Sports Item 481,Sports,Brand7,3165.52,2025-02-02
+P10482,Grocery Item 482,Grocery,Brand92,3493.96,2024-06-29
+P10483,Beauty Item 483,Beauty,Brand83,2299.98,2025-09-27
+P10484,Apparel Item 484,Apparel,Brand68,3156.41,2025-07-14
+P10485,Apparel Item 485,Apparel,Brand190,2942.36,2023-06-20
+P10486,Beauty Item 486,Beauty,Brand30,4510.73,2025-06-21
+P10487,Home & Kitchen Item 487,Home & Kitchen,Brand115,274.96,2023-10-19
+P10488,Beauty Item 488,Beauty,Brand152,1440.77,2025-03-20
+P10489,Home & Kitchen Item 489,Home & Kitchen,Brand129,4754.54,2024-08-02
+P10490,Beauty Item 490,Beauty,Brand12,4456.81,2021-10-01
+P10491,Toys Item 491,Toys,Brand169,2305.5,2022-11-27
+P10492,Electronics Item 492,Electronics,Brand118,3119.66,2022-03-22
+P10493,Grocery Item 493,Grocery,Brand16,1423.04,2023-02-22
+P10494,Toys Item 494,Toys,Brand103,981.2,2023-06-09
+P10495,Sports Item 495,Sports,Brand28,2345.31,2023-01-29
+P10496,Sports Item 496,Sports,Brand114,1799.09,2025-06-01
+P10497,Grocery Item 497,Grocery,Brand83,2939.1,2022-06-02
+P10498,Apparel Item 498,Apparel,Brand17,434.79,2025-02-13
+P10499,Electronics Item 499,Electronics,Brand160,4873.25,2022-04-12
+P10500,Beauty Item 500,Beauty,Brand141,4931.74,2021-11-01
+P10501,Electronics Item 501,Electronics,Brand98,3505.9,2022-06-24
+P10502,Beauty Item 502,Beauty,Brand76,2703.68,2023-04-14
+P10503,Beauty Item 503,Beauty,Brand155,1582.16,2023-06-01
+P10504,Grocery Item 504,Grocery,Brand180,4078.29,2025-03-09
+P10505,Toys Item 505,Toys,Brand168,3439.42,2022-03-06
+P10506,Toys Item 506,Toys,Brand142,854.95,2021-10-14
+P10507,Toys Item 507,Toys,Brand56,4559.09,2023-06-02
+P10508,Home & Kitchen Item 508,Home & Kitchen,Brand59,4121.56,2023-07-05
+P10509,Electronics Item 509,Electronics,Brand117,4751.51,2023-08-05
+P10510,Home & Kitchen Item 510,Home & Kitchen,Brand187,3642.31,2025-04-18
+P10511,Electronics Item 511,Electronics,Brand110,3086.41,2024-01-28
+P10512,Sports Item 512,Sports,Brand66,2120.3,2023-09-24
+P10513,Apparel Item 513,Apparel,Brand176,4667.01,2023-03-03
+P10514,Grocery Item 514,Grocery,Brand24,4337.02,2025-05-08
+P10515,Grocery Item 515,Grocery,Brand111,273.83,2025-04-15
+P10516,Sports Item 516,Sports,Brand190,180.52,2023-09-27
+P10517,Toys Item 517,Toys,Brand34,1913.49,2022-09-16
+P10518,Grocery Item 518,Grocery,Brand151,4062.24,2022-09-05
+P10519,Beauty Item 519,Beauty,Brand85,4937.02,2022-01-26
+P10520,Grocery Item 520,Grocery,Brand106,794.56,2023-11-05
+P10521,Toys Item 521,Toys,Brand171,2990.95,2023-06-16
+P10522,Toys Item 522,Toys,Brand185,1935.41,2025-07-16
+P10523,Electronics Item 523,Electronics,Brand154,4851.08,2024-01-29
+P10524,Electronics Item 524,Electronics,Brand27,4218.49,2022-08-03
+P10525,Beauty Item 525,Beauty,Brand55,4199.73,2024-12-17
+P10526,Sports Item 526,Sports,Brand124,2370.03,2024-07-27
+P10527,Toys Item 527,Toys,Brand28,2103.36,2023-11-12
+P10528,Toys Item 528,Toys,Brand143,1403.37,2023-10-08
+P10529,Grocery Item 529,Grocery,Brand196,329.06,2024-04-07
+P10530,Beauty Item 530,Beauty,Brand58,4330.38,2023-06-04
+P10531,Toys Item 531,Toys,Brand144,4073.86,2022-05-05
+P10532,Beauty Item 532,Beauty,Brand173,4998.6,2022-03-23
+P10533,Beauty Item 533,Beauty,Brand7,4983.35,2022-05-31
+P10534,Sports Item 534,Sports,Brand178,2799.39,2024-04-30
+P10535,Grocery Item 535,Grocery,Brand47,3856.49,2024-04-18
+P10536,Sports Item 536,Sports,Brand196,4726.59,2024-02-05
+P10537,Electronics Item 537,Electronics,Brand90,4255.75,2025-10-17
+P10538,Apparel Item 538,Apparel,Brand37,1274.37,2022-08-27
+P10539,Sports Item 539,Sports,Brand103,2280.19,2025-06-09
+P10540,Apparel Item 540,Apparel,Brand190,689.34,2022-04-12
+P10541,Grocery Item 541,Grocery,Brand24,4772.55,2022-11-08
+P10542,Apparel Item 542,Apparel,Brand97,3050.56,2023-06-23
+P10543,Home & Kitchen Item 543,Home & Kitchen,Brand88,1181.78,2024-12-11
+P10544,Electronics Item 544,Electronics,Brand80,3374.92,2021-10-13
+P10545,Electronics Item 545,Electronics,Brand199,3109.73,2022-08-24
+P10546,Beauty Item 546,Beauty,Brand22,1822.91,2025-07-14
+P10547,Apparel Item 547,Apparel,Brand41,612.11,2022-05-13
+P10548,Grocery Item 548,Grocery,Brand173,3374.29,2025-05-15
+P10549,Electronics Item 549,Electronics,Brand114,2625.52,2022-02-12
+P10550,Home & Kitchen Item 550,Home & Kitchen,Brand125,3872.98,2022-06-04
+P10551,Home & Kitchen Item 551,Home & Kitchen,Brand107,2624.81,2024-04-18
+P10552,Apparel Item 552,Apparel,Brand194,4268.3,2022-12-15
+P10553,Grocery Item 553,Grocery,Brand89,2781.94,2023-06-02
+P10554,Grocery Item 554,Grocery,Brand73,2826.64,2022-01-10
+P10555,Sports Item 555,Sports,Brand152,4389.44,2023-02-06
+P10556,Beauty Item 556,Beauty,Brand171,2047.24,2024-02-06
+P10557,Grocery Item 557,Grocery,Brand57,713.38,2023-08-12
+P10558,Beauty Item 558,Beauty,Brand15,192.47,2025-10-14
+P10559,Apparel Item 559,Apparel,Brand78,3787.93,2024-08-23
+P10560,Toys Item 560,Toys,Brand36,3120.53,2024-05-24
+P10561,Electronics Item 561,Electronics,Brand84,3535.19,2025-02-26
+P10562,Grocery Item 562,Grocery,Brand128,1104.17,2023-06-01
+P10563,Apparel Item 563,Apparel,Brand34,725.04,2023-09-12
+P10564,Beauty Item 564,Beauty,Brand181,122.0,2024-07-15
+P10565,Beauty Item 565,Beauty,Brand144,1785.41,2022-01-30
+P10566,Toys Item 566,Toys,Brand91,2970.09,2025-06-04
+P10567,Home & Kitchen Item 567,Home & Kitchen,Brand190,1991.61,2025-08-04
+P10568,Home & Kitchen Item 568,Home & Kitchen,Brand5,2215.5,2023-04-02
+P10569,Grocery Item 569,Grocery,Brand81,4525.59,2022-08-07
+P10570,Home & Kitchen Item 570,Home & Kitchen,Brand147,1773.86,2023-07-24
+P10571,Sports Item 571,Sports,Brand164,2594.25,2023-06-27
+P10572,Electronics Item 572,Electronics,Brand30,3929.08,2023-07-23
+P10573,Grocery Item 573,Grocery,Brand84,2012.89,2024-11-12
+P10574,Toys Item 574,Toys,Brand159,3129.33,2023-04-01
+P10575,Toys Item 575,Toys,Brand177,4318.7,2023-10-19
+P10576,Grocery Item 576,Grocery,Brand112,4750.13,2025-03-27
+P10577,Apparel Item 577,Apparel,Brand112,778.01,2022-07-11
+P10578,Home & Kitchen Item 578,Home & Kitchen,Brand135,4636.61,2025-05-21
+P10579,Home & Kitchen Item 579,Home & Kitchen,Brand80,2485.98,2023-12-04
+P10580,Apparel Item 580,Apparel,Brand86,1328.31,2024-11-19
+P10581,Grocery Item 581,Grocery,Brand131,2322.72,2022-04-12
+P10582,Grocery Item 582,Grocery,Brand136,4901.16,2022-12-20
+P10583,Apparel Item 583,Apparel,Brand199,2488.46,2023-11-14
+P10584,Electronics Item 584,Electronics,Brand187,1677.32,2022-03-18
+P10585,Toys Item 585,Toys,Brand38,3185.33,2024-07-03
+P10586,Grocery Item 586,Grocery,Brand38,1238.72,2024-05-23
+P10587,Apparel Item 587,Apparel,Brand45,425.52,2022-06-14
+P10588,Apparel Item 588,Apparel,Brand195,687.95,2022-02-25
+P10589,Grocery Item 589,Grocery,Brand46,683.83,2022-04-22
+P10590,Home & Kitchen Item 590,Home & Kitchen,Brand119,801.92,2022-09-01
+P10591,Toys Item 591,Toys,Brand149,737.19,2023-04-24
+P10592,Sports Item 592,Sports,Brand145,3222.33,2022-03-23
+P10593,Sports Item 593,Sports,Brand160,950.31,2024-01-07
+P10594,Toys Item 594,Toys,Brand161,1761.05,2024-01-21
+P10595,Apparel Item 595,Apparel,Brand113,4489.1,2025-06-12
+P10596,Home & Kitchen Item 596,Home & Kitchen,Brand114,2396.11,2022-04-15
+P10597,Electronics Item 597,Electronics,Brand71,3354.41,2022-07-06
+P10598,Grocery Item 598,Grocery,Brand91,902.98,2022-12-25
+P10599,Grocery Item 599,Grocery,Brand80,1001.83,2023-03-29
+P10600,Home & Kitchen Item 600,Home & Kitchen,Brand10,252.3,2025-07-05
+P10601,Electronics Item 601,Electronics,Brand74,886.23,2025-05-25
+P10602,Sports Item 602,Sports,Brand24,1429.02,2022-05-19
+P10603,Beauty Item 603,Beauty,Brand130,926.2,2023-09-03
+P10604,Home & Kitchen Item 604,Home & Kitchen,Brand149,489.08,2022-09-20
+P10605,Toys Item 605,Toys,Brand190,647.15,2025-08-06
+P10606,Home & Kitchen Item 606,Home & Kitchen,Brand147,2330.85,2022-03-05
+P10607,Apparel Item 607,Apparel,Brand83,1071.35,2022-06-08
+P10608,Home & Kitchen Item 608,Home & Kitchen,Brand129,1853.14,2024-12-25
+P10609,Grocery Item 609,Grocery,Brand116,2541.92,2025-04-01
+P10610,Toys Item 610,Toys,Brand88,3467.45,2021-10-28
+P10611,Grocery Item 611,Grocery,Brand130,244.6,2022-03-16
+P10612,Apparel Item 612,Apparel,Brand11,4007.08,2024-06-09
+P10613,Sports Item 613,Sports,Brand113,3158.11,2023-05-14
+P10614,Beauty Item 614,Beauty,Brand134,454.71,2022-05-30
+P10615,Apparel Item 615,Apparel,Brand94,4374.21,2023-09-27
+P10616,Electronics Item 616,Electronics,Brand100,4608.32,2023-07-15
+P10617,Toys Item 617,Toys,Brand87,352.34,2022-01-08
+P10618,Beauty Item 618,Beauty,Brand14,1420.54,2022-04-16
+P10619,Sports Item 619,Sports,Brand86,4040.7,2025-06-17
+P10620,Electronics Item 620,Electronics,Brand25,3753.89,2022-09-13
+P10621,Sports Item 621,Sports,Brand99,963.38,2024-03-27
+P10622,Electronics Item 622,Electronics,Brand186,1086.28,2022-02-23
+P10623,Beauty Item 623,Beauty,Brand39,1883.84,2023-12-17
+P10624,Grocery Item 624,Grocery,Brand150,2448.39,2022-02-08
+P10625,Apparel Item 625,Apparel,Brand90,3110.36,2024-02-02
+P10626,Sports Item 626,Sports,Brand179,1876.12,2022-02-11
+P10627,Home & Kitchen Item 627,Home & Kitchen,Brand34,2339.55,2022-06-29
+P10628,Sports Item 628,Sports,Brand22,3749.98,2024-02-03
+P10629,Beauty Item 629,Beauty,Brand97,231.58,2022-03-22
+P10630,Toys Item 630,Toys,Brand85,1299.56,2025-02-10
+P10631,Sports Item 631,Sports,Brand180,3581.08,2021-12-26
+P10632,Beauty Item 632,Beauty,Brand24,4481.27,2022-03-16
+P10633,Sports Item 633,Sports,Brand109,2582.8,2022-12-23
+P10634,Electronics Item 634,Electronics,Brand5,2683.96,2023-10-18
+P10635,Electronics Item 635,Electronics,Brand47,580.5,2024-08-17
+P10636,Electronics Item 636,Electronics,Brand197,2264.69,2023-02-07
+P10637,Apparel Item 637,Apparel,Brand58,2686.46,2025-01-21
+P10638,Apparel Item 638,Apparel,Brand20,1250.23,2024-03-03
+P10639,Toys Item 639,Toys,Brand26,1382.75,2022-12-25
+P10640,Toys Item 640,Toys,Brand139,1917.56,2022-11-16
+P10641,Grocery Item 641,Grocery,Brand170,149.35,2023-12-10
+P10642,Toys Item 642,Toys,Brand159,1644.29,2025-02-03
+P10643,Beauty Item 643,Beauty,Brand97,1096.67,2024-12-18
+P10644,Apparel Item 644,Apparel,Brand47,1671.11,2021-12-11
+P10645,Toys Item 645,Toys,Brand160,642.82,2024-11-24
+P10646,Sports Item 646,Sports,Brand113,4458.11,2025-08-01
+P10647,Home & Kitchen Item 647,Home & Kitchen,Brand94,2988.28,2022-01-13
+P10648,Sports Item 648,Sports,Brand61,3411.56,2023-05-04
+P10649,Beauty Item 649,Beauty,Brand73,3956.4,2023-04-24
+P10650,Apparel Item 650,Apparel,Brand137,2517.29,2024-06-27
+P10651,Electronics Item 651,Electronics,Brand121,480.26,2024-09-27
+P10652,Electronics Item 652,Electronics,Brand174,2708.68,2022-08-18
+P10653,Home & Kitchen Item 653,Home & Kitchen,Brand119,2954.86,2024-03-31
+P10654,Toys Item 654,Toys,Brand98,3739.93,2023-01-04
+P10655,Beauty Item 655,Beauty,Brand108,2186.71,2024-12-02
+P10656,Toys Item 656,Toys,Brand52,681.52,2022-06-09
+P10657,Apparel Item 657,Apparel,Brand65,1454.69,2025-07-15
+P10658,Sports Item 658,Sports,Brand124,1847.26,2023-09-30
+P10659,Beauty Item 659,Beauty,Brand27,3247.29,2021-11-03
+P10660,Toys Item 660,Toys,Brand133,2875.35,2025-02-16
+P10661,Electronics Item 661,Electronics,Brand22,1812.68,2024-12-05
+P10662,Electronics Item 662,Electronics,Brand116,4933.25,2022-12-13
+P10663,Apparel Item 663,Apparel,Brand112,3048.59,2025-04-25
+P10664,Apparel Item 664,Apparel,Brand116,1224.27,2023-11-14
+P10665,Grocery Item 665,Grocery,Brand107,553.82,2025-07-12
+P10666,Home & Kitchen Item 666,Home & Kitchen,Brand129,806.65,2023-09-25
+P10667,Apparel Item 667,Apparel,Brand99,1267.49,2025-05-15
+P10668,Electronics Item 668,Electronics,Brand58,845.37,2025-09-02
+P10669,Electronics Item 669,Electronics,Brand26,973.51,2021-10-27
+P10670,Sports Item 670,Sports,Brand86,1461.22,2025-01-03
+P10671,Apparel Item 671,Apparel,Brand10,908.2,2024-03-21
+P10672,Toys Item 672,Toys,Brand121,4488.99,2021-12-04
+P10673,Toys Item 673,Toys,Brand36,447.16,2021-11-15
+P10674,Home & Kitchen Item 674,Home & Kitchen,Brand115,2646.33,2022-05-18
+P10675,Grocery Item 675,Grocery,Brand21,2081.46,2025-09-21
+P10676,Electronics Item 676,Electronics,Brand56,4912.77,2024-12-27
+P10677,Beauty Item 677,Beauty,Brand187,604.59,2022-06-01
+P10678,Beauty Item 678,Beauty,Brand109,2019.39,2025-03-16
+P10679,Toys Item 679,Toys,Brand74,4848.88,2024-06-30
+P10680,Electronics Item 680,Electronics,Brand32,4334.26,2025-07-24
+P10681,Apparel Item 681,Apparel,Brand108,4094.51,2022-03-31
+P10682,Toys Item 682,Toys,Brand160,1326.62,2023-04-07
+P10683,Grocery Item 683,Grocery,Brand29,895.89,2023-01-10
+P10684,Beauty Item 684,Beauty,Brand138,3359.78,2025-09-26
+P10685,Sports Item 685,Sports,Brand132,4650.41,2022-08-09
+P10686,Apparel Item 686,Apparel,Brand184,2805.98,2025-01-08
+P10687,Electronics Item 687,Electronics,Brand110,2879.48,2025-10-26
+P10688,Beauty Item 688,Beauty,Brand91,1435.9,2024-06-24
+P10689,Beauty Item 689,Beauty,Brand107,3858.99,2024-10-11
+P10690,Sports Item 690,Sports,Brand172,975.87,2025-05-07
+P10691,Beauty Item 691,Beauty,Brand93,1652.21,2025-06-13
+P10692,Beauty Item 692,Beauty,Brand140,2155.91,2022-12-25
+P10693,Toys Item 693,Toys,Brand130,2562.67,2022-09-21
+P10694,Grocery Item 694,Grocery,Brand100,1249.93,2023-03-12
+P10695,Grocery Item 695,Grocery,Brand163,618.44,2023-08-29
+P10696,Electronics Item 696,Electronics,Brand65,3072.57,2025-09-26
+P10697,Electronics Item 697,Electronics,Brand18,1478.72,2023-11-23
+P10698,Apparel Item 698,Apparel,Brand188,2927.13,2022-02-22
+P10699,Sports Item 699,Sports,Brand27,814.1,2022-07-26
+P10700,Sports Item 700,Sports,Brand194,2431.64,2023-12-19
+P10701,Apparel Item 701,Apparel,Brand12,2686.32,2023-11-08
+P10702,Beauty Item 702,Beauty,Brand87,306.53,2022-03-23
+P10703,Apparel Item 703,Apparel,Brand200,1716.19,2021-12-27
+P10704,Home & Kitchen Item 704,Home & Kitchen,Brand179,715.35,2023-02-22
+P10705,Sports Item 705,Sports,Brand47,363.71,2025-01-26
+P10706,Grocery Item 706,Grocery,Brand184,4950.3,2023-04-06
+P10707,Grocery Item 707,Grocery,Brand76,1645.65,2024-09-12
+P10708,Grocery Item 708,Grocery,Brand52,4058.88,2025-08-05
+P10709,Electronics Item 709,Electronics,Brand80,1310.47,2022-12-09
+P10710,Home & Kitchen Item 710,Home & Kitchen,Brand140,3423.44,2023-03-05
+P10711,Electronics Item 711,Electronics,Brand10,3813.13,2022-03-15
+P10712,Apparel Item 712,Apparel,Brand74,2998.41,2023-10-29
+P10713,Toys Item 713,Toys,Brand200,2384.3,2025-07-24
+P10714,Toys Item 714,Toys,Brand168,2088.61,2023-12-20
+P10715,Electronics Item 715,Electronics,Brand32,1776.9,2023-10-07
+P10716,Home & Kitchen Item 716,Home & Kitchen,Brand103,4651.17,2023-05-13
+P10717,Home & Kitchen Item 717,Home & Kitchen,Brand87,4161.57,2024-10-12
+P10718,Home & Kitchen Item 718,Home & Kitchen,Brand178,4826.88,2023-01-15
+P10719,Electronics Item 719,Electronics,Brand133,665.27,2024-05-01
+P10720,Toys Item 720,Toys,Brand22,3667.79,2021-10-01
+P10721,Home & Kitchen Item 721,Home & Kitchen,Brand21,4694.79,2023-06-01
+P10722,Beauty Item 722,Beauty,Brand47,947.1,2022-10-08
+P10723,Electronics Item 723,Electronics,Brand83,379.16,2025-04-02
+P10724,Grocery Item 724,Grocery,Brand84,3718.55,2022-02-14
+P10725,Electronics Item 725,Electronics,Brand79,2893.64,2023-04-30
+P10726,Beauty Item 726,Beauty,Brand184,4217.05,2023-06-10
+P10727,Apparel Item 727,Apparel,Brand177,741.87,2023-05-04
+P10728,Electronics Item 728,Electronics,Brand115,3986.57,2025-08-04
+P10729,Sports Item 729,Sports,Brand91,1048.06,2022-05-19
+P10730,Home & Kitchen Item 730,Home & Kitchen,Brand71,860.1,2022-03-30
+P10731,Toys Item 731,Toys,Brand15,863.12,2025-05-29
+P10732,Sports Item 732,Sports,Brand164,4082.14,2023-07-21
+P10733,Electronics Item 733,Electronics,Brand132,3342.73,2022-01-07
+P10734,Apparel Item 734,Apparel,Brand8,2639.17,2025-01-10
+P10735,Toys Item 735,Toys,Brand156,1826.21,2022-01-10
+P10736,Toys Item 736,Toys,Brand113,4392.14,2025-08-19
+P10737,Apparel Item 737,Apparel,Brand18,1992.6,2024-07-03
+P10738,Toys Item 738,Toys,Brand166,4092.17,2023-10-10
+P10739,Electronics Item 739,Electronics,Brand99,2223.72,2022-08-25
+P10740,Grocery Item 740,Grocery,Brand155,1915.87,2024-12-19
+P10741,Sports Item 741,Sports,Brand116,2340.26,2023-10-01
+P10742,Electronics Item 742,Electronics,Brand114,1541.82,2025-05-25
+P10743,Beauty Item 743,Beauty,Brand36,3750.67,2022-11-10
+P10744,Electronics Item 744,Electronics,Brand102,2538.47,2024-01-25
+P10745,Sports Item 745,Sports,Brand72,1199.45,2024-06-05
+P10746,Grocery Item 746,Grocery,Brand7,4502.89,2024-10-13
+P10747,Home & Kitchen Item 747,Home & Kitchen,Brand133,1950.26,2023-08-29
+P10748,Beauty Item 748,Beauty,Brand31,2740.59,2024-05-11
+P10749,Toys Item 749,Toys,Brand67,4537.04,2021-11-18
+P10750,Home & Kitchen Item 750,Home & Kitchen,Brand55,3139.98,2022-05-25
+P10751,Electronics Item 751,Electronics,Brand178,628.65,2023-01-28
+P10752,Apparel Item 752,Apparel,Brand32,4702.17,2025-01-25
+P10753,Toys Item 753,Toys,Brand19,3157.15,2023-04-18
+P10754,Apparel Item 754,Apparel,Brand183,1707.78,2023-05-02
+P10755,Grocery Item 755,Grocery,Brand175,739.4,2024-01-14
+P10756,Sports Item 756,Sports,Brand89,3980.42,2021-11-06
+P10757,Grocery Item 757,Grocery,Brand141,3119.36,2022-10-15
+P10758,Electronics Item 758,Electronics,Brand77,2690.63,2024-12-11
+P10759,Sports Item 759,Sports,Brand182,4474.77,2021-11-25
+P10760,Sports Item 760,Sports,Brand45,3953.56,2023-10-20
+P10761,Beauty Item 761,Beauty,Brand58,800.79,2025-02-23
+P10762,Apparel Item 762,Apparel,Brand36,1593.02,2024-07-02
+P10763,Toys Item 763,Toys,Brand127,1280.02,2025-09-06
+P10764,Electronics Item 764,Electronics,Brand142,3732.53,2022-08-14
+P10765,Electronics Item 765,Electronics,Brand120,215.99,2022-09-26
+P10766,Apparel Item 766,Apparel,Brand157,2870.95,2025-05-06
+P10767,Grocery Item 767,Grocery,Brand80,3824.17,2023-08-06
+P10768,Sports Item 768,Sports,Brand185,4389.99,2023-02-22
+P10769,Beauty Item 769,Beauty,Brand106,1743.3,2023-07-14
+P10770,Toys Item 770,Toys,Brand148,4115.22,2025-05-31
+P10771,Apparel Item 771,Apparel,Brand82,597.63,2022-03-24
+P10772,Grocery Item 772,Grocery,Brand116,4239.94,2023-03-20
+P10773,Sports Item 773,Sports,Brand133,681.07,2023-11-24
+P10774,Apparel Item 774,Apparel,Brand200,2016.57,2022-09-26
+P10775,Sports Item 775,Sports,Brand151,3996.61,2024-10-22
+P10776,Toys Item 776,Toys,Brand34,792.09,2023-05-27
+P10777,Beauty Item 777,Beauty,Brand15,1184.79,2025-02-17
+P10778,Beauty Item 778,Beauty,Brand40,3625.15,2024-02-15
+P10779,Apparel Item 779,Apparel,Brand42,3614.18,2024-01-08
+P10780,Sports Item 780,Sports,Brand58,3223.68,2023-11-21
+P10781,Beauty Item 781,Beauty,Brand73,3485.04,2025-05-21
+P10782,Electronics Item 782,Electronics,Brand51,2736.49,2022-04-08
+P10783,Beauty Item 783,Beauty,Brand71,1296.41,2025-02-15
+P10784,Sports Item 784,Sports,Brand78,1761.2,2022-05-20
+P10785,Beauty Item 785,Beauty,Brand24,948.91,2023-01-04
+P10786,Sports Item 786,Sports,Brand44,4546.83,2022-07-05
+P10787,Beauty Item 787,Beauty,Brand40,2937.79,2024-11-13
+P10788,Sports Item 788,Sports,Brand160,2034.21,2021-10-15
+P10789,Beauty Item 789,Beauty,Brand87,2336.93,2022-09-01
+P10790,Grocery Item 790,Grocery,Brand8,4739.05,2025-05-16
+P10791,Grocery Item 791,Grocery,Brand165,809.09,2022-08-05
+P10792,Electronics Item 792,Electronics,Brand167,2951.84,2024-08-24
+P10793,Toys Item 793,Toys,Brand147,2554.15,2023-06-29
+P10794,Beauty Item 794,Beauty,Brand164,3076.7,2025-08-28
+P10795,Home & Kitchen Item 795,Home & Kitchen,Brand161,139.65,2022-10-08
+P10796,Electronics Item 796,Electronics,Brand165,4367.01,2024-02-19
+P10797,Home & Kitchen Item 797,Home & Kitchen,Brand63,4663.99,2021-12-27
+P10798,Home & Kitchen Item 798,Home & Kitchen,Brand77,2847.41,2023-04-15
+P10799,Grocery Item 799,Grocery,Brand177,3498.42,2025-06-29
+P10800,Apparel Item 800,Apparel,Brand113,4616.37,2023-07-01
+P10801,Home & Kitchen Item 801,Home & Kitchen,Brand119,3550.83,2024-09-07
+P10802,Electronics Item 802,Electronics,Brand156,805.07,2025-01-08
+P10803,Electronics Item 803,Electronics,Brand184,2902.63,2024-01-15
+P10804,Sports Item 804,Sports,Brand89,3053.24,2023-08-05
+P10805,Apparel Item 805,Apparel,Brand195,2149.45,2023-10-02
+P10806,Beauty Item 806,Beauty,Brand144,3695.4,2025-03-26
+P10807,Electronics Item 807,Electronics,Brand62,4675.12,2023-03-19
+P10808,Grocery Item 808,Grocery,Brand69,4631.56,2023-04-23
+P10809,Apparel Item 809,Apparel,Brand37,2281.65,2025-04-14
+P10810,Grocery Item 810,Grocery,Brand75,610.53,2023-09-04
+P10811,Toys Item 811,Toys,Brand158,4924.96,2023-06-26
+P10812,Apparel Item 812,Apparel,Brand41,4202.55,2023-12-29
+P10813,Beauty Item 813,Beauty,Brand185,667.08,2024-01-28
+P10814,Apparel Item 814,Apparel,Brand196,4608.17,2024-12-07
+P10815,Home & Kitchen Item 815,Home & Kitchen,Brand132,4355.99,2023-03-18
+P10816,Home & Kitchen Item 816,Home & Kitchen,Brand79,2618.25,2023-01-15
+P10817,Grocery Item 817,Grocery,Brand24,2976.81,2023-08-16
+P10818,Beauty Item 818,Beauty,Brand118,2025.06,2024-06-23
+P10819,Apparel Item 819,Apparel,Brand150,321.07,2023-11-07
+P10820,Grocery Item 820,Grocery,Brand13,1709.23,2024-04-01
+P10821,Home & Kitchen Item 821,Home & Kitchen,Brand153,4024.12,2022-02-28
+P10822,Sports Item 822,Sports,Brand121,72.93,2024-03-23
+P10823,Beauty Item 823,Beauty,Brand3,1700.82,2025-03-23
+P10824,Home & Kitchen Item 824,Home & Kitchen,Brand35,2020.94,2024-05-06
+P10825,Sports Item 825,Sports,Brand94,2710.11,2023-07-27
+P10826,Electronics Item 826,Electronics,Brand12,4603.29,2023-08-01
+P10827,Grocery Item 827,Grocery,Brand146,1764.41,2022-09-05
+P10828,Apparel Item 828,Apparel,Brand93,1767.42,2022-09-22
+P10829,Electronics Item 829,Electronics,Brand19,3700.63,2023-08-30
+P10830,Beauty Item 830,Beauty,Brand116,2288.48,2022-09-29
+P10831,Electronics Item 831,Electronics,Brand160,1161.79,2022-01-05
+P10832,Beauty Item 832,Beauty,Brand31,2289.58,2025-02-08
+P10833,Grocery Item 833,Grocery,Brand101,747.24,2023-09-26
+P10834,Toys Item 834,Toys,Brand87,923.12,2022-09-13
+P10835,Electronics Item 835,Electronics,Brand194,2516.92,2025-01-07
+P10836,Apparel Item 836,Apparel,Brand155,2123.68,2022-12-22
+P10837,Home & Kitchen Item 837,Home & Kitchen,Brand129,4578.49,2025-08-08
+P10838,Grocery Item 838,Grocery,Brand10,1843.85,2025-01-22
+P10839,Sports Item 839,Sports,Brand86,2923.91,2023-03-04
+P10840,Beauty Item 840,Beauty,Brand117,3179.71,2024-12-28
+P10841,Beauty Item 841,Beauty,Brand132,114.82,2025-01-16
+P10842,Electronics Item 842,Electronics,Brand157,3334.51,2024-01-16
+P10843,Apparel Item 843,Apparel,Brand101,931.28,2022-05-16
+P10844,Sports Item 844,Sports,Brand77,4807.3,2022-07-02
+P10845,Electronics Item 845,Electronics,Brand130,785.88,2022-12-21
+P10846,Beauty Item 846,Beauty,Brand126,2102.39,2021-11-08
+P10847,Beauty Item 847,Beauty,Brand77,472.48,2023-03-02
+P10848,Toys Item 848,Toys,Brand5,4984.53,2023-10-06
+P10849,Electronics Item 849,Electronics,Brand173,2535.87,2025-03-19
+P10850,Home & Kitchen Item 850,Home & Kitchen,Brand150,2997.16,2024-02-07
+P10851,Toys Item 851,Toys,Brand186,382.03,2021-12-20
+P10852,Sports Item 852,Sports,Brand7,3762.3,2022-06-25
+P10853,Home & Kitchen Item 853,Home & Kitchen,Brand68,1089.03,2022-02-25
+P10854,Toys Item 854,Toys,Brand199,4495.37,2022-08-02
+P10855,Beauty Item 855,Beauty,Brand59,1065.44,2021-10-13
+P10856,Grocery Item 856,Grocery,Brand150,993.9,2023-02-19
+P10857,Apparel Item 857,Apparel,Brand135,230.92,2022-04-20
+P10858,Sports Item 858,Sports,Brand159,2386.73,2023-09-12
+P10859,Apparel Item 859,Apparel,Brand175,2845.96,2024-06-20
+P10860,Grocery Item 860,Grocery,Brand147,375.26,2021-11-25
+P10861,Grocery Item 861,Grocery,Brand49,3888.86,2025-09-21
+P10862,Home & Kitchen Item 862,Home & Kitchen,Brand81,2293.78,2023-06-25
+P10863,Apparel Item 863,Apparel,Brand106,2645.73,2021-12-15
+P10864,Apparel Item 864,Apparel,Brand106,2231.78,2023-01-06
+P10865,Toys Item 865,Toys,Brand157,2033.78,2023-03-09
+P10866,Toys Item 866,Toys,Brand189,2820.22,2021-10-01
+P10867,Grocery Item 867,Grocery,Brand181,818.44,2025-01-20
+P10868,Beauty Item 868,Beauty,Brand54,950.54,2022-09-07
+P10869,Electronics Item 869,Electronics,Brand170,4315.84,2023-02-23
+P10870,Beauty Item 870,Beauty,Brand97,4733.27,2024-01-26
+P10871,Apparel Item 871,Apparel,Brand118,1897.88,2022-11-03
+P10872,Electronics Item 872,Electronics,Brand140,1390.19,2023-11-04
+P10873,Sports Item 873,Sports,Brand198,3237.8,2021-10-14
+P10874,Sports Item 874,Sports,Brand165,2073.23,2021-12-10
+P10875,Electronics Item 875,Electronics,Brand157,175.66,2023-02-11
+P10876,Apparel Item 876,Apparel,Brand64,822.96,2024-04-06
+P10877,Beauty Item 877,Beauty,Brand77,3594.06,2024-07-26
+P10878,Electronics Item 878,Electronics,Brand198,3311.67,2024-03-17
+P10879,Sports Item 879,Sports,Brand54,184.13,2021-12-16
+P10880,Sports Item 880,Sports,Brand126,1148.76,2024-01-19
+P10881,Home & Kitchen Item 881,Home & Kitchen,Brand90,1193.82,2022-09-08
+P10882,Toys Item 882,Toys,Brand185,3375.87,2024-04-17
+P10883,Electronics Item 883,Electronics,Brand32,147.57,2022-08-12
+P10884,Sports Item 884,Sports,Brand140,565.34,2023-09-13
+P10885,Home & Kitchen Item 885,Home & Kitchen,Brand89,4009.58,2025-01-03
+P10886,Electronics Item 886,Electronics,Brand11,933.8,2024-03-19
+P10887,Sports Item 887,Sports,Brand21,3281.09,2023-11-20
+P10888,Home & Kitchen Item 888,Home & Kitchen,Brand168,1229.0,2024-05-22
+P10889,Sports Item 889,Sports,Brand123,542.23,2024-08-17
+P10890,Apparel Item 890,Apparel,Brand138,1253.7,2024-04-22
+P10891,Beauty Item 891,Beauty,Brand179,3625.22,2024-04-21
+P10892,Apparel Item 892,Apparel,Brand28,4285.7,2022-05-18
+P10893,Sports Item 893,Sports,Brand151,4159.59,2024-06-26
+P10894,Apparel Item 894,Apparel,Brand13,2016.06,2022-01-27
+P10895,Beauty Item 895,Beauty,Brand58,3357.02,2022-04-02
+P10896,Apparel Item 896,Apparel,Brand14,1064.67,2025-04-07
+P10897,Home & Kitchen Item 897,Home & Kitchen,Brand85,1501.08,2021-10-21
+P10898,Home & Kitchen Item 898,Home & Kitchen,Brand26,4486.86,2022-01-03
+P10899,Toys Item 899,Toys,Brand36,114.36,2025-10-19
+P10900,Beauty Item 900,Beauty,Brand41,473.27,2023-07-19
+P10901,Sports Item 901,Sports,Brand122,1079.04,2023-02-25
+P10902,Sports Item 902,Sports,Brand52,181.33,2024-03-20
+P10903,Electronics Item 903,Electronics,Brand74,948.11,2022-03-17
+P10904,Grocery Item 904,Grocery,Brand197,2936.06,2025-04-29
+P10905,Sports Item 905,Sports,Brand147,2136.05,2024-07-11
+P10906,Beauty Item 906,Beauty,Brand190,4468.72,2021-10-10
+P10907,Toys Item 907,Toys,Brand10,4096.35,2024-11-05
+P10908,Home & Kitchen Item 908,Home & Kitchen,Brand46,1742.0,2025-08-16
+P10909,Toys Item 909,Toys,Brand102,1334.15,2023-01-19
+P10910,Apparel Item 910,Apparel,Brand192,1929.48,2024-03-16
+P10911,Grocery Item 911,Grocery,Brand3,2971.96,2024-02-26
+P10912,Beauty Item 912,Beauty,Brand155,1376.92,2025-03-24
+P10913,Electronics Item 913,Electronics,Brand73,3139.54,2023-04-13
+P10914,Sports Item 914,Sports,Brand140,2076.59,2022-11-21
+P10915,Home & Kitchen Item 915,Home & Kitchen,Brand35,2782.63,2023-01-01
+P10916,Home & Kitchen Item 916,Home & Kitchen,Brand70,2208.83,2024-09-30
+P10917,Toys Item 917,Toys,Brand29,1507.61,2023-12-22
+P10918,Apparel Item 918,Apparel,Brand188,4744.84,2023-04-04
+P10919,Sports Item 919,Sports,Brand66,3829.85,2021-10-19
+P10920,Apparel Item 920,Apparel,Brand4,743.56,2023-12-09
+P10921,Toys Item 921,Toys,Brand76,4348.92,2022-08-24
+P10922,Sports Item 922,Sports,Brand194,2462.78,2024-09-29
+P10923,Apparel Item 923,Apparel,Brand157,4478.03,2022-03-31
+P10924,Home & Kitchen Item 924,Home & Kitchen,Brand110,4009.28,2022-12-09
+P10925,Electronics Item 925,Electronics,Brand23,2154.81,2023-08-01
+P10926,Sports Item 926,Sports,Brand25,161.22,2024-10-16
+P10927,Apparel Item 927,Apparel,Brand123,1379.95,2024-01-06
+P10928,Apparel Item 928,Apparel,Brand2,2731.09,2024-05-13
+P10929,Home & Kitchen Item 929,Home & Kitchen,Brand61,3185.72,2023-04-29
+P10930,Toys Item 930,Toys,Brand69,1326.54,2023-12-24
+P10931,Electronics Item 931,Electronics,Brand150,739.81,2021-10-10
+P10932,Beauty Item 932,Beauty,Brand3,4182.9,2024-05-12
+P10933,Sports Item 933,Sports,Brand93,4922.79,2021-12-11
+P10934,Apparel Item 934,Apparel,Brand16,2652.17,2022-01-31
+P10935,Grocery Item 935,Grocery,Brand120,899.81,2024-02-09
+P10936,Apparel Item 936,Apparel,Brand104,1397.92,2021-12-24
+P10937,Beauty Item 937,Beauty,Brand181,141.03,2024-02-01
+P10938,Sports Item 938,Sports,Brand31,4575.78,2022-03-31
+P10939,Electronics Item 939,Electronics,Brand95,632.87,2022-05-20
+P10940,Apparel Item 940,Apparel,Brand57,2903.76,2025-01-29
+P10941,Home & Kitchen Item 941,Home & Kitchen,Brand40,1406.57,2023-04-12
+P10942,Sports Item 942,Sports,Brand156,2793.18,2023-09-25
+P10943,Home & Kitchen Item 943,Home & Kitchen,Brand180,3274.53,2022-10-01
+P10944,Home & Kitchen Item 944,Home & Kitchen,Brand194,4157.22,2022-10-25
+P10945,Toys Item 945,Toys,Brand171,1071.79,2024-08-08
+P10946,Toys Item 946,Toys,Brand64,104.43,2022-01-05
+P10947,Toys Item 947,Toys,Brand153,727.58,2025-05-15
+P10948,Beauty Item 948,Beauty,Brand115,4505.09,2022-11-13
+P10949,Sports Item 949,Sports,Brand93,4375.76,2025-05-23
+P10950,Beauty Item 950,Beauty,Brand29,3007.19,2025-06-25
+P10951,Toys Item 951,Toys,Brand141,3022.56,2022-12-29
+P10952,Apparel Item 952,Apparel,Brand147,3341.93,2022-10-26
+P10953,Apparel Item 953,Apparel,Brand43,918.09,2023-12-28
+P10954,Toys Item 954,Toys,Brand134,4576.34,2023-05-09
+P10955,Grocery Item 955,Grocery,Brand175,2122.91,2024-09-04
+P10956,Sports Item 956,Sports,Brand150,1946.54,2023-02-01
+P10957,Grocery Item 957,Grocery,Brand131,2618.64,2023-05-01
+P10958,Toys Item 958,Toys,Brand15,282.48,2023-04-15
+P10959,Apparel Item 959,Apparel,Brand132,873.1,2023-07-02
+P10960,Home & Kitchen Item 960,Home & Kitchen,Brand145,3703.27,2025-07-03
+P10961,Beauty Item 961,Beauty,Brand119,459.85,2022-01-21
+P10962,Toys Item 962,Toys,Brand79,3035.6,2021-10-09
+P10963,Grocery Item 963,Grocery,Brand102,1264.48,2024-05-26
+P10964,Toys Item 964,Toys,Brand1,1977.01,2024-08-09
+P10965,Beauty Item 965,Beauty,Brand19,1479.03,2025-07-29
+P10966,Home & Kitchen Item 966,Home & Kitchen,Brand89,1810.58,2021-11-25
+P10967,Grocery Item 967,Grocery,Brand139,3609.28,2025-06-28
+P10968,Grocery Item 968,Grocery,Brand121,1520.75,2025-08-26
+P10969,Electronics Item 969,Electronics,Brand105,2853.7,2024-10-26
+P10970,Toys Item 970,Toys,Brand35,2406.45,2022-03-26
+P10971,Sports Item 971,Sports,Brand166,3335.17,2023-06-22
+P10972,Electronics Item 972,Electronics,Brand98,4687.31,2023-04-25
+P10973,Toys Item 973,Toys,Brand97,3676.23,2023-09-21
+P10974,Grocery Item 974,Grocery,Brand175,1113.95,2022-02-12
+P10975,Toys Item 975,Toys,Brand139,204.36,2025-01-30
+P10976,Sports Item 976,Sports,Brand90,1348.21,2025-03-01
+P10977,Apparel Item 977,Apparel,Brand138,2995.64,2023-08-17
+P10978,Beauty Item 978,Beauty,Brand33,304.56,2021-09-30
+P10979,Apparel Item 979,Apparel,Brand1,2507.01,2025-09-13
+P10980,Electronics Item 980,Electronics,Brand119,3004.37,2022-01-19
+P10981,Sports Item 981,Sports,Brand140,1704.51,2023-06-14
+P10982,Beauty Item 982,Beauty,Brand98,3866.02,2024-07-16
+P10983,Apparel Item 983,Apparel,Brand118,577.66,2023-11-21
+P10984,Apparel Item 984,Apparel,Brand71,421.93,2024-10-08
+P10985,Sports Item 985,Sports,Brand196,3654.53,2025-03-12
+P10986,Grocery Item 986,Grocery,Brand170,2502.68,2023-06-24
+P10987,Beauty Item 987,Beauty,Brand197,3457.59,2025-09-27
+P10988,Apparel Item 988,Apparel,Brand53,2202.4,2025-06-14
+P10989,Grocery Item 989,Grocery,Brand153,1269.69,2025-08-22
+P10990,Home & Kitchen Item 990,Home & Kitchen,Brand154,4104.56,2022-01-22
+P10991,Sports Item 991,Sports,Brand13,4007.11,2024-06-15
+P10992,Sports Item 992,Sports,Brand12,3488.75,2023-07-29
+P10993,Home & Kitchen Item 993,Home & Kitchen,Brand60,1397.12,2022-10-20
+P10994,Apparel Item 994,Apparel,Brand194,2971.64,2025-07-06
+P10995,Apparel Item 995,Apparel,Brand129,1836.82,2024-03-16
+P10996,Apparel Item 996,Apparel,Brand188,503.33,2022-08-07
+P10997,Electronics Item 997,Electronics,Brand148,4590.7,2022-06-23
+P10998,Toys Item 998,Toys,Brand173,727.25,2024-01-12
+P10999,Apparel Item 999,Apparel,Brand78,4753.67,2025-01-09
+P11000,Sports Item 1000,Sports,Brand134,2257.73,2024-08-03
+P11001,Home & Kitchen Item 1001,Home & Kitchen,Brand77,966.41,2024-04-14
+P11002,Grocery Item 1002,Grocery,Brand143,2732.41,2022-07-06
+P11003,Sports Item 1003,Sports,Brand45,4371.08,2022-04-26
+P11004,Sports Item 1004,Sports,Brand110,3674.51,2022-09-17
+P11005,Home & Kitchen Item 1005,Home & Kitchen,Brand13,4042.48,2023-11-24
+P11006,Sports Item 1006,Sports,Brand172,3310.98,2023-09-10
+P11007,Toys Item 1007,Toys,Brand135,3476.77,2024-01-16
+P11008,Sports Item 1008,Sports,Brand107,4253.52,2023-07-16
+P11009,Apparel Item 1009,Apparel,Brand77,1285.86,2023-09-20
+P11010,Apparel Item 1010,Apparel,Brand194,2472.65,2022-10-24
+P11011,Home & Kitchen Item 1011,Home & Kitchen,Brand62,1144.99,2024-07-25
+P11012,Electronics Item 1012,Electronics,Brand182,4938.96,2025-01-07
+P11013,Toys Item 1013,Toys,Brand119,4723.09,2025-07-03
+P11014,Beauty Item 1014,Beauty,Brand106,245.16,2023-06-29
+P11015,Beauty Item 1015,Beauty,Brand136,3542.6,2025-01-28
+P11016,Home & Kitchen Item 1016,Home & Kitchen,Brand63,4629.98,2024-05-25
+P11017,Apparel Item 1017,Apparel,Brand85,943.85,2022-03-15
+P11018,Grocery Item 1018,Grocery,Brand116,2861.33,2023-10-01
+P11019,Grocery Item 1019,Grocery,Brand138,4581.67,2021-10-07
+P11020,Toys Item 1020,Toys,Brand49,218.03,2025-07-16
+P11021,Electronics Item 1021,Electronics,Brand97,3502.23,2022-01-19
+P11022,Beauty Item 1022,Beauty,Brand155,1521.88,2025-08-10
+P11023,Toys Item 1023,Toys,Brand19,4625.76,2024-10-09
+P11024,Toys Item 1024,Toys,Brand195,4856.74,2022-07-14
+P11025,Sports Item 1025,Sports,Brand172,4724.12,2022-09-11
+P11026,Apparel Item 1026,Apparel,Brand123,2397.36,2024-08-28
+P11027,Toys Item 1027,Toys,Brand86,4317.11,2024-02-17
+P11028,Grocery Item 1028,Grocery,Brand55,4230.52,2024-10-05
+P11029,Sports Item 1029,Sports,Brand31,1629.55,2023-02-22
+P11030,Apparel Item 1030,Apparel,Brand179,4153.13,2022-06-10
+P11031,Sports Item 1031,Sports,Brand53,233.19,2023-08-09
+P11032,Apparel Item 1032,Apparel,Brand142,3001.54,2024-01-10
+P11033,Toys Item 1033,Toys,Brand73,1188.54,2023-09-11
+P11034,Home & Kitchen Item 1034,Home & Kitchen,Brand137,646.81,2022-03-11
+P11035,Electronics Item 1035,Electronics,Brand79,430.92,2024-05-12
+P11036,Electronics Item 1036,Electronics,Brand132,3496.63,2023-01-15
+P11037,Home & Kitchen Item 1037,Home & Kitchen,Brand26,1732.38,2021-10-11
+P11038,Home & Kitchen Item 1038,Home & Kitchen,Brand195,3637.6,2024-01-13
+P11039,Apparel Item 1039,Apparel,Brand95,373.51,2024-01-28
+P11040,Home & Kitchen Item 1040,Home & Kitchen,Brand12,1610.69,2022-09-03
+P11041,Toys Item 1041,Toys,Brand57,2720.48,2025-01-04
+P11042,Grocery Item 1042,Grocery,Brand67,3964.08,2022-09-22
+P11043,Beauty Item 1043,Beauty,Brand149,1627.82,2021-10-16
+P11044,Home & Kitchen Item 1044,Home & Kitchen,Brand76,3148.16,2024-12-21
+P11045,Apparel Item 1045,Apparel,Brand85,4435.59,2024-07-15
+P11046,Home & Kitchen Item 1046,Home & Kitchen,Brand146,3098.52,2024-06-13
+P11047,Home & Kitchen Item 1047,Home & Kitchen,Brand141,1203.15,2022-02-27
+P11048,Sports Item 1048,Sports,Brand87,170.78,2024-05-20
+P11049,Toys Item 1049,Toys,Brand126,4356.99,2021-10-09
+P11050,Sports Item 1050,Sports,Brand190,155.28,2023-01-29
+P11051,Home & Kitchen Item 1051,Home & Kitchen,Brand44,4379.77,2021-09-20
+P11052,Toys Item 1052,Toys,Brand91,2668.24,2024-11-17
+P11053,Apparel Item 1053,Apparel,Brand185,4698.39,2022-10-06
+P11054,Home & Kitchen Item 1054,Home & Kitchen,Brand48,4003.98,2022-10-15
+P11055,Sports Item 1055,Sports,Brand16,4989.77,2022-11-21
+P11056,Grocery Item 1056,Grocery,Brand20,1786.02,2022-01-30
+P11057,Grocery Item 1057,Grocery,Brand196,3847.58,2025-10-16
+P11058,Home & Kitchen Item 1058,Home & Kitchen,Brand36,2039.56,2022-04-17
+P11059,Apparel Item 1059,Apparel,Brand18,2425.38,2021-11-11
+P11060,Apparel Item 1060,Apparel,Brand3,3156.15,2024-08-08
+P11061,Beauty Item 1061,Beauty,Brand117,4374.7,2023-09-26
+P11062,Grocery Item 1062,Grocery,Brand159,4921.21,2022-04-02
+P11063,Sports Item 1063,Sports,Brand158,3852.95,2023-02-13
+P11064,Sports Item 1064,Sports,Brand125,2117.95,2025-09-27
+P11065,Grocery Item 1065,Grocery,Brand137,2135.72,2022-09-26
+P11066,Home & Kitchen Item 1066,Home & Kitchen,Brand4,3701.03,2025-09-25
+P11067,Beauty Item 1067,Beauty,Brand185,1231.95,2024-04-15
+P11068,Beauty Item 1068,Beauty,Brand74,596.85,2025-09-24
+P11069,Beauty Item 1069,Beauty,Brand179,1805.38,2022-01-18
+P11070,Home & Kitchen Item 1070,Home & Kitchen,Brand46,1471.83,2025-03-24
+P11071,Grocery Item 1071,Grocery,Brand135,1516.73,2024-12-29
+P11072,Apparel Item 1072,Apparel,Brand50,1206.36,2022-05-09
+P11073,Beauty Item 1073,Beauty,Brand65,258.36,2023-11-04
+P11074,Electronics Item 1074,Electronics,Brand102,138.48,2025-05-21
+P11075,Electronics Item 1075,Electronics,Brand104,4939.23,2023-04-03
+P11076,Beauty Item 1076,Beauty,Brand63,2167.48,2021-12-02
+P11077,Apparel Item 1077,Apparel,Brand77,1952.42,2021-12-29
+P11078,Toys Item 1078,Toys,Brand21,3414.25,2022-03-01
+P11079,Toys Item 1079,Toys,Brand167,1130.36,2025-08-26
+P11080,Grocery Item 1080,Grocery,Brand104,4752.31,2023-09-14
+P11081,Home & Kitchen Item 1081,Home & Kitchen,Brand142,3942.41,2023-02-28
+P11082,Grocery Item 1082,Grocery,Brand164,492.58,2025-10-10
+P11083,Sports Item 1083,Sports,Brand44,2117.02,2025-05-13
+P11084,Home & Kitchen Item 1084,Home & Kitchen,Brand112,4401.64,2022-03-19
+P11085,Toys Item 1085,Toys,Brand85,4726.42,2022-08-28
+P11086,Toys Item 1086,Toys,Brand25,2363.64,2022-11-13
+P11087,Grocery Item 1087,Grocery,Brand59,3086.39,2024-08-23
+P11088,Toys Item 1088,Toys,Brand178,876.82,2022-08-26
+P11089,Home & Kitchen Item 1089,Home & Kitchen,Brand70,4956.28,2025-07-26
+P11090,Grocery Item 1090,Grocery,Brand176,1196.77,2024-04-03
+P11091,Beauty Item 1091,Beauty,Brand145,4716.52,2022-02-20
+P11092,Grocery Item 1092,Grocery,Brand46,3265.75,2024-01-24
+P11093,Grocery Item 1093,Grocery,Brand54,3058.3,2022-07-15
+P11094,Apparel Item 1094,Apparel,Brand193,2587.81,2021-10-31
+P11095,Toys Item 1095,Toys,Brand102,1191.82,2025-05-25
+P11096,Electronics Item 1096,Electronics,Brand42,923.81,2022-09-01
+P11097,Apparel Item 1097,Apparel,Brand146,1141.41,2023-08-25
+P11098,Sports Item 1098,Sports,Brand139,972.87,2023-12-20
+P11099,Home & Kitchen Item 1099,Home & Kitchen,Brand194,3908.94,2025-01-16
+P11100,Toys Item 1100,Toys,Brand177,1783.12,2021-10-07
+P11101,Grocery Item 1101,Grocery,Brand129,336.32,2023-11-21
+P11102,Grocery Item 1102,Grocery,Brand26,4847.06,2023-05-18
+P11103,Apparel Item 1103,Apparel,Brand20,4424.74,2023-12-02
+P11104,Beauty Item 1104,Beauty,Brand197,4642.37,2022-05-21
+P11105,Beauty Item 1105,Beauty,Brand102,4974.79,2023-12-31
+P11106,Grocery Item 1106,Grocery,Brand163,910.78,2024-04-18
+P11107,Toys Item 1107,Toys,Brand116,2011.4,2023-01-29
+P11108,Apparel Item 1108,Apparel,Brand92,3803.28,2022-09-23
+P11109,Home & Kitchen Item 1109,Home & Kitchen,Brand111,3495.3,2024-10-14
+P11110,Sports Item 1110,Sports,Brand150,811.78,2022-02-14
+P11111,Home & Kitchen Item 1111,Home & Kitchen,Brand22,4088.37,2022-05-12
+P11112,Electronics Item 1112,Electronics,Brand64,1160.98,2021-10-30
+P11113,Grocery Item 1113,Grocery,Brand22,1157.9,2024-04-29
+P11114,Apparel Item 1114,Apparel,Brand98,2708.02,2021-11-02
+P11115,Toys Item 1115,Toys,Brand163,2985.05,2024-12-18
+P11116,Sports Item 1116,Sports,Brand100,2921.43,2024-01-20
+P11117,Electronics Item 1117,Electronics,Brand28,502.86,2025-04-25
+P11118,Grocery Item 1118,Grocery,Brand79,4393.43,2023-05-03
+P11119,Electronics Item 1119,Electronics,Brand195,1364.72,2024-04-25
+P11120,Grocery Item 1120,Grocery,Brand34,691.1,2025-05-04
+P11121,Apparel Item 1121,Apparel,Brand111,4449.3,2023-04-24
+P11122,Beauty Item 1122,Beauty,Brand143,4780.47,2022-12-15
+P11123,Home & Kitchen Item 1123,Home & Kitchen,Brand27,4317.53,2025-09-06
+P11124,Grocery Item 1124,Grocery,Brand91,4057.1,2022-09-20
+P11125,Grocery Item 1125,Grocery,Brand153,3293.45,2022-06-23
+P11126,Toys Item 1126,Toys,Brand84,2776.74,2023-09-02
+P11127,Grocery Item 1127,Grocery,Brand75,480.58,2023-07-05
+P11128,Home & Kitchen Item 1128,Home & Kitchen,Brand200,2071.84,2025-05-09
+P11129,Sports Item 1129,Sports,Brand144,1894.81,2024-06-19
+P11130,Beauty Item 1130,Beauty,Brand134,1335.78,2024-11-16
+P11131,Sports Item 1131,Sports,Brand98,3630.93,2024-11-16
+P11132,Apparel Item 1132,Apparel,Brand69,2504.58,2024-02-21
+P11133,Electronics Item 1133,Electronics,Brand127,451.18,2025-01-04
+P11134,Grocery Item 1134,Grocery,Brand43,1139.91,2023-05-23
+P11135,Electronics Item 1135,Electronics,Brand108,3432.13,2024-02-24
+P11136,Home & Kitchen Item 1136,Home & Kitchen,Brand20,426.85,2023-10-21
+P11137,Electronics Item 1137,Electronics,Brand64,4263.47,2021-10-14
+P11138,Sports Item 1138,Sports,Brand127,2500.98,2022-07-01
+P11139,Beauty Item 1139,Beauty,Brand51,2428.9,2023-04-06
+P11140,Grocery Item 1140,Grocery,Brand35,2982.42,2024-02-14
+P11141,Grocery Item 1141,Grocery,Brand102,4132.17,2023-12-19
+P11142,Toys Item 1142,Toys,Brand159,1771.66,2023-09-12
+P11143,Toys Item 1143,Toys,Brand85,3406.18,2023-05-12
+P11144,Electronics Item 1144,Electronics,Brand111,2850.37,2022-03-06
+P11145,Beauty Item 1145,Beauty,Brand35,1371.79,2024-02-22
+P11146,Electronics Item 1146,Electronics,Brand155,4399.22,2021-12-06
+P11147,Apparel Item 1147,Apparel,Brand123,3997.26,2024-01-25
+P11148,Apparel Item 1148,Apparel,Brand102,3309.34,2024-01-15
+P11149,Electronics Item 1149,Electronics,Brand189,4260.38,2021-12-06
+P11150,Sports Item 1150,Sports,Brand126,4343.11,2022-08-07
+P11151,Toys Item 1151,Toys,Brand63,3556.4,2024-01-01
+P11152,Home & Kitchen Item 1152,Home & Kitchen,Brand72,4193.22,2023-08-17
+P11153,Electronics Item 1153,Electronics,Brand30,3502.48,2022-09-01
+P11154,Apparel Item 1154,Apparel,Brand152,3416.7,2022-10-08
+P11155,Apparel Item 1155,Apparel,Brand175,3112.13,2022-09-29
+P11156,Grocery Item 1156,Grocery,Brand187,3775.95,2023-03-29
+P11157,Sports Item 1157,Sports,Brand54,835.1,2023-05-16
+P11158,Toys Item 1158,Toys,Brand75,4410.31,2021-12-11
+P11159,Grocery Item 1159,Grocery,Brand105,4365.63,2022-01-20
+P11160,Home & Kitchen Item 1160,Home & Kitchen,Brand36,194.77,2022-04-11
+P11161,Electronics Item 1161,Electronics,Brand62,4137.79,2024-05-30
+P11162,Sports Item 1162,Sports,Brand40,687.91,2021-10-26
+P11163,Home & Kitchen Item 1163,Home & Kitchen,Brand97,1708.84,2025-05-31
+P11164,Home & Kitchen Item 1164,Home & Kitchen,Brand154,3730.37,2023-02-21
+P11165,Beauty Item 1165,Beauty,Brand103,845.76,2022-10-31
+P11166,Beauty Item 1166,Beauty,Brand178,4098.94,2023-06-26
+P11167,Beauty Item 1167,Beauty,Brand10,4169.06,2023-10-24
+P11168,Sports Item 1168,Sports,Brand138,2561.97,2022-07-01
+P11169,Sports Item 1169,Sports,Brand22,81.61,2025-03-20
+P11170,Toys Item 1170,Toys,Brand64,1470.84,2022-02-21
+P11171,Sports Item 1171,Sports,Brand91,3103.79,2024-11-23
+P11172,Sports Item 1172,Sports,Brand157,4906.87,2025-07-31
+P11173,Beauty Item 1173,Beauty,Brand166,3177.48,2022-01-11
+P11174,Sports Item 1174,Sports,Brand103,1336.03,2023-12-20
+P11175,Toys Item 1175,Toys,Brand111,3188.33,2025-03-27
+P11176,Grocery Item 1176,Grocery,Brand26,2722.93,2024-05-18
+P11177,Apparel Item 1177,Apparel,Brand131,3910.23,2022-12-02
+P11178,Beauty Item 1178,Beauty,Brand149,579.55,2021-12-21
+P11179,Beauty Item 1179,Beauty,Brand57,3817.09,2023-05-01
+P11180,Electronics Item 1180,Electronics,Brand101,2729.27,2023-03-26
+P11181,Toys Item 1181,Toys,Brand174,4816.81,2022-07-12
+P11182,Sports Item 1182,Sports,Brand129,1742.27,2024-12-25
+P11183,Electronics Item 1183,Electronics,Brand7,3181.48,2023-02-14
+P11184,Grocery Item 1184,Grocery,Brand76,4663.54,2023-07-01
+P11185,Grocery Item 1185,Grocery,Brand30,557.42,2021-09-25
+P11186,Apparel Item 1186,Apparel,Brand90,4689.28,2024-01-30
+P11187,Electronics Item 1187,Electronics,Brand117,3455.03,2024-09-01
+P11188,Beauty Item 1188,Beauty,Brand124,385.79,2023-11-16
+P11189,Home & Kitchen Item 1189,Home & Kitchen,Brand25,1539.77,2023-05-16
+P11190,Sports Item 1190,Sports,Brand179,3555.45,2023-04-17
+P11191,Electronics Item 1191,Electronics,Brand18,383.39,2024-02-23
+P11192,Grocery Item 1192,Grocery,Brand182,2931.74,2025-03-08
+P11193,Grocery Item 1193,Grocery,Brand88,1762.12,2022-03-12
+P11194,Grocery Item 1194,Grocery,Brand174,3123.53,2024-11-27
+P11195,Sports Item 1195,Sports,Brand63,276.42,2022-12-08
+P11196,Apparel Item 1196,Apparel,Brand142,4364.11,2024-12-06
+P11197,Electronics Item 1197,Electronics,Brand144,4868.77,2023-06-09
+P11198,Home & Kitchen Item 1198,Home & Kitchen,Brand60,4845.95,2023-07-23
+P11199,Sports Item 1199,Sports,Brand48,3760.78,2024-10-13
+P11200,Sports Item 1200,Sports,Brand169,693.93,2023-05-28
+P11201,Home & Kitchen Item 1201,Home & Kitchen,Brand8,3803.4,2022-05-21
+P11202,Apparel Item 1202,Apparel,Brand116,171.71,2022-07-05
+P11203,Home & Kitchen Item 1203,Home & Kitchen,Brand100,159.51,2025-10-20
+P11204,Sports Item 1204,Sports,Brand55,1651.87,2024-09-03
+P11205,Electronics Item 1205,Electronics,Brand193,2468.78,2021-11-18
+P11206,Toys Item 1206,Toys,Brand17,3863.52,2022-08-04
+P11207,Grocery Item 1207,Grocery,Brand138,3432.31,2024-10-12
+P11208,Electronics Item 1208,Electronics,Brand84,2257.22,2024-09-21
+P11209,Home & Kitchen Item 1209,Home & Kitchen,Brand30,1404.45,2024-05-10
+P11210,Sports Item 1210,Sports,Brand126,4985.77,2022-11-14
+P11211,Sports Item 1211,Sports,Brand81,2159.6,2022-06-25
+P11212,Home & Kitchen Item 1212,Home & Kitchen,Brand157,2284.37,2023-08-18
+P11213,Beauty Item 1213,Beauty,Brand30,859.94,2023-11-17
+P11214,Electronics Item 1214,Electronics,Brand118,3984.31,2022-05-14
+P11215,Apparel Item 1215,Apparel,Brand173,3483.73,2021-11-14
+P11216,Toys Item 1216,Toys,Brand77,1142.81,2022-05-20
+P11217,Beauty Item 1217,Beauty,Brand22,457.79,2022-01-22
+P11218,Apparel Item 1218,Apparel,Brand81,3418.47,2025-03-02
+P11219,Apparel Item 1219,Apparel,Brand79,3289.83,2025-03-04
+P11220,Apparel Item 1220,Apparel,Brand96,1402.63,2021-12-09
+P11221,Apparel Item 1221,Apparel,Brand131,4756.77,2023-08-26
+P11222,Home & Kitchen Item 1222,Home & Kitchen,Brand153,797.74,2025-01-20
+P11223,Beauty Item 1223,Beauty,Brand99,2190.06,2023-06-16
+P11224,Apparel Item 1224,Apparel,Brand125,4720.9,2022-04-07
+P11225,Beauty Item 1225,Beauty,Brand178,2127.65,2022-03-18
+P11226,Apparel Item 1226,Apparel,Brand143,3210.7,2024-11-22
+P11227,Home & Kitchen Item 1227,Home & Kitchen,Brand74,2018.09,2025-01-15
+P11228,Apparel Item 1228,Apparel,Brand81,1407.37,2023-04-20
+P11229,Beauty Item 1229,Beauty,Brand14,4920.69,2023-10-25
+P11230,Grocery Item 1230,Grocery,Brand125,2076.2,2025-01-23
+P11231,Apparel Item 1231,Apparel,Brand99,4475.79,2022-09-05
+P11232,Beauty Item 1232,Beauty,Brand168,1188.28,2023-01-20
+P11233,Home & Kitchen Item 1233,Home & Kitchen,Brand176,1104.87,2023-01-26
+P11234,Home & Kitchen Item 1234,Home & Kitchen,Brand182,204.11,2023-05-04
+P11235,Home & Kitchen Item 1235,Home & Kitchen,Brand43,3275.75,2025-05-13
+P11236,Beauty Item 1236,Beauty,Brand8,1874.21,2024-08-04
+P11237,Electronics Item 1237,Electronics,Brand9,4328.57,2024-04-15
+P11238,Apparel Item 1238,Apparel,Brand138,2392.39,2024-03-17
+P11239,Apparel Item 1239,Apparel,Brand200,4842.56,2023-04-07
+P11240,Beauty Item 1240,Beauty,Brand191,968.35,2023-01-19
+P11241,Beauty Item 1241,Beauty,Brand131,4349.68,2025-03-12
+P11242,Beauty Item 1242,Beauty,Brand30,3894.15,2024-04-29
+P11243,Toys Item 1243,Toys,Brand140,3866.06,2023-10-09
+P11244,Beauty Item 1244,Beauty,Brand194,4231.68,2025-08-05
+P11245,Toys Item 1245,Toys,Brand185,3817.07,2023-05-10
+P11246,Beauty Item 1246,Beauty,Brand56,3149.79,2023-06-12
+P11247,Grocery Item 1247,Grocery,Brand189,699.66,2022-03-01
+P11248,Toys Item 1248,Toys,Brand64,211.0,2024-02-28
+P11249,Toys Item 1249,Toys,Brand9,4608.2,2023-04-22
+P11250,Electronics Item 1250,Electronics,Brand90,3102.42,2025-05-04
+P11251,Home & Kitchen Item 1251,Home & Kitchen,Brand31,3992.86,2024-07-01
+P11252,Apparel Item 1252,Apparel,Brand189,2433.54,2022-07-13
+P11253,Sports Item 1253,Sports,Brand90,630.68,2021-11-04
+P11254,Beauty Item 1254,Beauty,Brand162,669.67,2023-06-06
+P11255,Apparel Item 1255,Apparel,Brand158,3443.55,2025-01-17
+P11256,Toys Item 1256,Toys,Brand53,2180.01,2024-09-01
+P11257,Toys Item 1257,Toys,Brand16,1042.6,2022-08-19
+P11258,Electronics Item 1258,Electronics,Brand137,2483.39,2024-04-02
+P11259,Beauty Item 1259,Beauty,Brand138,367.83,2024-11-19
+P11260,Electronics Item 1260,Electronics,Brand181,2930.76,2024-03-09
+P11261,Electronics Item 1261,Electronics,Brand147,1381.52,2024-04-30
+P11262,Toys Item 1262,Toys,Brand132,3997.92,2022-01-07
+P11263,Toys Item 1263,Toys,Brand25,1586.29,2025-01-25
+P11264,Toys Item 1264,Toys,Brand106,2303.34,2025-06-30
+P11265,Electronics Item 1265,Electronics,Brand168,107.52,2025-02-12
+P11266,Sports Item 1266,Sports,Brand34,408.61,2024-06-05
+P11267,Apparel Item 1267,Apparel,Brand183,1992.84,2024-01-09
+P11268,Toys Item 1268,Toys,Brand64,2425.7,2022-01-14
+P11269,Home & Kitchen Item 1269,Home & Kitchen,Brand126,3020.1,2025-01-11
+P11270,Beauty Item 1270,Beauty,Brand162,1493.73,2024-04-27
+P11271,Sports Item 1271,Sports,Brand107,3490.16,2023-09-22
+P11272,Home & Kitchen Item 1272,Home & Kitchen,Brand20,4307.61,2022-04-11
+P11273,Toys Item 1273,Toys,Brand197,3910.26,2025-04-22
+P11274,Home & Kitchen Item 1274,Home & Kitchen,Brand132,246.11,2024-04-08
+P11275,Sports Item 1275,Sports,Brand95,2428.51,2023-04-12
+P11276,Home & Kitchen Item 1276,Home & Kitchen,Brand84,569.4,2022-07-26
+P11277,Grocery Item 1277,Grocery,Brand199,1248.12,2021-09-20
+P11278,Grocery Item 1278,Grocery,Brand188,4933.98,2023-04-05
+P11279,Sports Item 1279,Sports,Brand171,755.35,2021-12-01
+P11280,Electronics Item 1280,Electronics,Brand17,2519.5,2022-10-31
+P11281,Home & Kitchen Item 1281,Home & Kitchen,Brand56,3109.87,2023-06-03
+P11282,Toys Item 1282,Toys,Brand55,3527.2,2023-01-20
+P11283,Electronics Item 1283,Electronics,Brand83,2820.26,2024-03-28
+P11284,Electronics Item 1284,Electronics,Brand141,98.37,2022-08-03
+P11285,Apparel Item 1285,Apparel,Brand145,1665.98,2023-02-09
+P11286,Toys Item 1286,Toys,Brand88,2612.67,2022-01-01
+P11287,Toys Item 1287,Toys,Brand13,484.94,2025-07-27
+P11288,Grocery Item 1288,Grocery,Brand161,1785.6,2023-04-02
+P11289,Grocery Item 1289,Grocery,Brand32,214.36,2024-12-10
+P11290,Home & Kitchen Item 1290,Home & Kitchen,Brand117,438.96,2025-10-28
+P11291,Home & Kitchen Item 1291,Home & Kitchen,Brand52,2014.77,2021-12-19
+P11292,Apparel Item 1292,Apparel,Brand167,706.94,2024-02-19
+P11293,Apparel Item 1293,Apparel,Brand71,2859.33,2025-04-21
+P11294,Sports Item 1294,Sports,Brand93,3462.85,2024-06-04
+P11295,Grocery Item 1295,Grocery,Brand96,4012.9,2022-02-07
+P11296,Sports Item 1296,Sports,Brand43,1040.74,2025-07-15
+P11297,Home & Kitchen Item 1297,Home & Kitchen,Brand161,879.04,2024-02-12
+P11298,Sports Item 1298,Sports,Brand180,567.61,2024-07-07
+P11299,Home & Kitchen Item 1299,Home & Kitchen,Brand168,3200.33,2025-04-26
+P11300,Sports Item 1300,Sports,Brand25,3547.05,2025-10-27
+P11301,Apparel Item 1301,Apparel,Brand123,206.35,2025-05-23
+P11302,Apparel Item 1302,Apparel,Brand152,4684.25,2024-07-23
+P11303,Beauty Item 1303,Beauty,Brand175,307.26,2023-05-02
+P11304,Grocery Item 1304,Grocery,Brand3,2729.42,2021-12-05
+P11305,Electronics Item 1305,Electronics,Brand31,3559.85,2023-06-18
+P11306,Sports Item 1306,Sports,Brand34,4361.3,2023-02-24
+P11307,Grocery Item 1307,Grocery,Brand59,3584.73,2023-09-06
+P11308,Grocery Item 1308,Grocery,Brand188,4018.55,2025-04-03
+P11309,Grocery Item 1309,Grocery,Brand81,1730.28,2023-10-08
+P11310,Electronics Item 1310,Electronics,Brand36,4083.38,2023-09-07
+P11311,Toys Item 1311,Toys,Brand193,446.57,2025-01-30
+P11312,Sports Item 1312,Sports,Brand174,4479.34,2025-01-10
+P11313,Grocery Item 1313,Grocery,Brand136,2760.58,2022-09-02
+P11314,Grocery Item 1314,Grocery,Brand157,4095.62,2022-03-08
+P11315,Apparel Item 1315,Apparel,Brand113,2288.98,2023-11-10
+P11316,Sports Item 1316,Sports,Brand55,3235.71,2022-04-22
+P11317,Sports Item 1317,Sports,Brand39,2655.69,2023-07-09
+P11318,Beauty Item 1318,Beauty,Brand176,3671.37,2023-05-07
+P11319,Toys Item 1319,Toys,Brand56,454.07,2025-05-05
+P11320,Grocery Item 1320,Grocery,Brand36,348.74,2025-02-19
+P11321,Beauty Item 1321,Beauty,Brand187,1273.16,2023-09-04
+P11322,Electronics Item 1322,Electronics,Brand110,839.75,2024-01-24
+P11323,Toys Item 1323,Toys,Brand36,4365.33,2024-06-09
+P11324,Electronics Item 1324,Electronics,Brand166,1135.11,2025-05-10
+P11325,Apparel Item 1325,Apparel,Brand142,4880.53,2022-06-17
+P11326,Beauty Item 1326,Beauty,Brand185,1717.63,2022-06-03
+P11327,Electronics Item 1327,Electronics,Brand200,951.48,2021-12-15
+P11328,Grocery Item 1328,Grocery,Brand169,3959.01,2024-02-20
+P11329,Apparel Item 1329,Apparel,Brand133,3310.6,2022-06-05
+P11330,Beauty Item 1330,Beauty,Brand49,2516.07,2023-08-19
+P11331,Electronics Item 1331,Electronics,Brand166,2799.05,2025-07-10
+P11332,Toys Item 1332,Toys,Brand62,3610.05,2023-01-20
+P11333,Home & Kitchen Item 1333,Home & Kitchen,Brand29,1180.85,2024-06-23
+P11334,Home & Kitchen Item 1334,Home & Kitchen,Brand164,4981.85,2022-07-01
+P11335,Grocery Item 1335,Grocery,Brand136,4875.23,2025-10-05
+P11336,Electronics Item 1336,Electronics,Brand82,3269.11,2025-02-01
+P11337,Home & Kitchen Item 1337,Home & Kitchen,Brand146,1037.74,2023-06-21
+P11338,Electronics Item 1338,Electronics,Brand140,3417.13,2021-12-31
+P11339,Apparel Item 1339,Apparel,Brand196,407.38,2023-03-10
+P11340,Toys Item 1340,Toys,Brand19,201.73,2025-09-25
+P11341,Beauty Item 1341,Beauty,Brand18,1325.53,2025-10-01
+P11342,Electronics Item 1342,Electronics,Brand56,2339.98,2025-08-09
+P11343,Grocery Item 1343,Grocery,Brand102,4347.95,2022-12-27
+P11344,Electronics Item 1344,Electronics,Brand161,3649.49,2021-10-31
+P11345,Beauty Item 1345,Beauty,Brand197,3726.4,2023-07-02
+P11346,Home & Kitchen Item 1346,Home & Kitchen,Brand180,2156.19,2023-07-29
+P11347,Grocery Item 1347,Grocery,Brand164,1762.38,2022-10-27
+P11348,Beauty Item 1348,Beauty,Brand158,1886.64,2024-12-21
+P11349,Electronics Item 1349,Electronics,Brand22,4938.87,2024-02-03
+P11350,Grocery Item 1350,Grocery,Brand131,248.54,2024-09-08
+P11351,Toys Item 1351,Toys,Brand40,4341.81,2022-10-27
+P11352,Electronics Item 1352,Electronics,Brand101,2914.44,2022-07-16
+P11353,Sports Item 1353,Sports,Brand196,2221.15,2022-03-09
+P11354,Sports Item 1354,Sports,Brand165,3640.03,2025-06-16
+P11355,Electronics Item 1355,Electronics,Brand179,2459.01,2023-05-18
+P11356,Sports Item 1356,Sports,Brand62,4373.45,2025-07-03
+P11357,Apparel Item 1357,Apparel,Brand23,4508.47,2023-05-24
+P11358,Grocery Item 1358,Grocery,Brand117,2137.52,2022-05-25
+P11359,Beauty Item 1359,Beauty,Brand15,1420.3,2024-02-04
+P11360,Sports Item 1360,Sports,Brand190,2982.13,2022-02-20
+P11361,Sports Item 1361,Sports,Brand45,4566.2,2025-02-27
+P11362,Grocery Item 1362,Grocery,Brand182,1092.78,2025-01-21
+P11363,Sports Item 1363,Sports,Brand3,3133.68,2024-11-28
+P11364,Home & Kitchen Item 1364,Home & Kitchen,Brand89,3176.22,2022-11-23
+P11365,Beauty Item 1365,Beauty,Brand185,3678.91,2024-05-17
+P11366,Apparel Item 1366,Apparel,Brand96,701.26,2025-02-12
+P11367,Sports Item 1367,Sports,Brand200,3593.33,2024-04-27
+P11368,Sports Item 1368,Sports,Brand31,4549.71,2025-08-30
+P11369,Electronics Item 1369,Electronics,Brand110,939.43,2024-04-20
+P11370,Beauty Item 1370,Beauty,Brand17,1225.84,2024-05-09
+P11371,Sports Item 1371,Sports,Brand148,4858.41,2022-04-23
+P11372,Grocery Item 1372,Grocery,Brand128,945.84,2023-04-11
+P11373,Beauty Item 1373,Beauty,Brand93,4279.21,2025-07-08
+P11374,Home & Kitchen Item 1374,Home & Kitchen,Brand146,2486.78,2024-11-22
+P11375,Electronics Item 1375,Electronics,Brand41,1273.79,2024-05-25
+P11376,Toys Item 1376,Toys,Brand27,4360.21,2022-08-11
+P11377,Sports Item 1377,Sports,Brand186,2254.26,2025-03-07
+P11378,Apparel Item 1378,Apparel,Brand190,2598.35,2022-12-22
+P11379,Grocery Item 1379,Grocery,Brand12,1828.21,2025-10-04
+P11380,Apparel Item 1380,Apparel,Brand12,2985.11,2023-03-08
+P11381,Electronics Item 1381,Electronics,Brand99,859.44,2024-12-26
+P11382,Apparel Item 1382,Apparel,Brand10,1985.85,2022-09-23
+P11383,Toys Item 1383,Toys,Brand183,4848.59,2022-02-25
+P11384,Home & Kitchen Item 1384,Home & Kitchen,Brand58,1327.76,2024-01-09
+P11385,Apparel Item 1385,Apparel,Brand107,3300.85,2021-10-15
+P11386,Electronics Item 1386,Electronics,Brand70,1659.69,2025-05-23
+P11387,Beauty Item 1387,Beauty,Brand96,3878.69,2025-02-27
+P11388,Beauty Item 1388,Beauty,Brand173,697.82,2025-07-14
+P11389,Apparel Item 1389,Apparel,Brand58,4850.61,2022-12-08
+P11390,Grocery Item 1390,Grocery,Brand103,2296.26,2025-06-10
+P11391,Home & Kitchen Item 1391,Home & Kitchen,Brand73,1218.45,2024-02-01
+P11392,Electronics Item 1392,Electronics,Brand23,413.81,2022-09-23
+P11393,Home & Kitchen Item 1393,Home & Kitchen,Brand3,890.3,2023-10-05
+P11394,Apparel Item 1394,Apparel,Brand75,2622.88,2022-09-01
+P11395,Toys Item 1395,Toys,Brand78,1718.17,2022-05-03
+P11396,Apparel Item 1396,Apparel,Brand119,4152.97,2023-10-06
+P11397,Beauty Item 1397,Beauty,Brand127,2182.89,2024-09-24
+P11398,Sports Item 1398,Sports,Brand140,1281.14,2024-06-14
+P11399,Apparel Item 1399,Apparel,Brand2,3104.87,2023-07-13
+P11400,Grocery Item 1400,Grocery,Brand60,3548.55,2022-10-16
+P11401,Electronics Item 1401,Electronics,Brand163,876.86,2021-12-09
+P11402,Grocery Item 1402,Grocery,Brand86,879.72,2025-10-27
+P11403,Toys Item 1403,Toys,Brand169,231.52,2023-09-20
+P11404,Toys Item 1404,Toys,Brand189,3695.19,2021-10-01
+P11405,Electronics Item 1405,Electronics,Brand27,3335.83,2024-09-04
+P11406,Beauty Item 1406,Beauty,Brand61,2399.42,2023-06-23
+P11407,Home & Kitchen Item 1407,Home & Kitchen,Brand16,4228.64,2025-01-11
+P11408,Sports Item 1408,Sports,Brand72,4038.07,2025-04-22
+P11409,Grocery Item 1409,Grocery,Brand60,2947.5,2022-11-30
+P11410,Home & Kitchen Item 1410,Home & Kitchen,Brand180,4347.94,2023-09-28
+P11411,Home & Kitchen Item 1411,Home & Kitchen,Brand192,1068.91,2025-05-09
+P11412,Beauty Item 1412,Beauty,Brand25,604.0,2022-12-29
+P11413,Apparel Item 1413,Apparel,Brand164,1385.26,2023-08-14
+P11414,Grocery Item 1414,Grocery,Brand152,332.58,2022-08-24
+P11415,Grocery Item 1415,Grocery,Brand112,2679.29,2022-02-11
+P11416,Apparel Item 1416,Apparel,Brand61,4686.2,2024-03-11
+P11417,Electronics Item 1417,Electronics,Brand81,244.75,2023-08-17
+P11418,Sports Item 1418,Sports,Brand189,654.44,2023-12-31
+P11419,Electronics Item 1419,Electronics,Brand116,2288.39,2024-04-21
+P11420,Apparel Item 1420,Apparel,Brand20,4672.68,2024-09-09
+P11421,Apparel Item 1421,Apparel,Brand200,1614.97,2022-07-20
+P11422,Grocery Item 1422,Grocery,Brand40,2560.81,2025-03-27
+P11423,Apparel Item 1423,Apparel,Brand116,255.79,2023-03-20
+P11424,Electronics Item 1424,Electronics,Brand105,784.3,2025-02-24
+P11425,Beauty Item 1425,Beauty,Brand92,4933.82,2024-08-30
+P11426,Home & Kitchen Item 1426,Home & Kitchen,Brand79,4827.34,2023-03-26
+P11427,Electronics Item 1427,Electronics,Brand31,74.45,2025-04-27
+P11428,Apparel Item 1428,Apparel,Brand176,4761.47,2024-02-14
+P11429,Toys Item 1429,Toys,Brand181,3213.64,2021-12-02
+P11430,Beauty Item 1430,Beauty,Brand11,4346.2,2024-08-15
+P11431,Toys Item 1431,Toys,Brand84,2300.96,2024-12-30
+P11432,Grocery Item 1432,Grocery,Brand183,2602.2,2024-06-08
+P11433,Electronics Item 1433,Electronics,Brand102,2469.79,2022-12-13
+P11434,Grocery Item 1434,Grocery,Brand174,3350.98,2024-02-25
+P11435,Electronics Item 1435,Electronics,Brand45,741.27,2025-08-27
+P11436,Home & Kitchen Item 1436,Home & Kitchen,Brand116,198.37,2022-09-17
+P11437,Sports Item 1437,Sports,Brand141,1574.25,2024-06-05
+P11438,Grocery Item 1438,Grocery,Brand119,3538.17,2025-04-04
+P11439,Toys Item 1439,Toys,Brand36,1049.17,2025-02-23
+P11440,Grocery Item 1440,Grocery,Brand16,3383.49,2024-07-31
+P11441,Apparel Item 1441,Apparel,Brand51,4851.06,2023-08-01
+P11442,Electronics Item 1442,Electronics,Brand176,514.81,2022-04-18
+P11443,Sports Item 1443,Sports,Brand22,3379.38,2022-07-25
+P11444,Beauty Item 1444,Beauty,Brand67,2246.56,2025-05-29
+P11445,Grocery Item 1445,Grocery,Brand17,4347.3,2024-09-20
+P11446,Sports Item 1446,Sports,Brand114,926.89,2025-02-08
+P11447,Grocery Item 1447,Grocery,Brand85,3478.5,2025-02-21
+P11448,Grocery Item 1448,Grocery,Brand119,4198.67,2025-07-18
+P11449,Apparel Item 1449,Apparel,Brand147,4725.84,2023-05-26
+P11450,Toys Item 1450,Toys,Brand186,3432.08,2023-08-13
+P11451,Home & Kitchen Item 1451,Home & Kitchen,Brand8,2511.02,2023-09-07
+P11452,Sports Item 1452,Sports,Brand110,3108.34,2024-11-10
+P11453,Electronics Item 1453,Electronics,Brand55,4351.08,2024-10-11
+P11454,Electronics Item 1454,Electronics,Brand72,2874.52,2023-04-30
+P11455,Apparel Item 1455,Apparel,Brand9,200.42,2022-05-21
+P11456,Beauty Item 1456,Beauty,Brand158,4658.2,2024-06-13
+P11457,Sports Item 1457,Sports,Brand76,3463.16,2023-01-12
+P11458,Home & Kitchen Item 1458,Home & Kitchen,Brand141,3398.74,2023-02-21
+P11459,Grocery Item 1459,Grocery,Brand23,1117.59,2024-04-05
+P11460,Home & Kitchen Item 1460,Home & Kitchen,Brand36,3311.48,2023-06-24
+P11461,Apparel Item 1461,Apparel,Brand165,1999.63,2022-11-18
+P11462,Apparel Item 1462,Apparel,Brand162,3273.6,2022-10-12
+P11463,Toys Item 1463,Toys,Brand5,577.64,2023-09-07
+P11464,Toys Item 1464,Toys,Brand183,3306.33,2023-10-25
+P11465,Home & Kitchen Item 1465,Home & Kitchen,Brand140,4997.1,2023-02-10
+P11466,Electronics Item 1466,Electronics,Brand145,288.65,2023-01-05
+P11467,Electronics Item 1467,Electronics,Brand100,4887.01,2024-04-24
+P11468,Apparel Item 1468,Apparel,Brand7,2064.19,2024-01-15
+P11469,Beauty Item 1469,Beauty,Brand57,4360.23,2025-08-30
+P11470,Toys Item 1470,Toys,Brand200,3922.81,2024-04-02
+P11471,Grocery Item 1471,Grocery,Brand121,2856.73,2022-11-10
+P11472,Electronics Item 1472,Electronics,Brand197,3705.32,2022-07-21
+P11473,Apparel Item 1473,Apparel,Brand41,4398.65,2025-04-07
+P11474,Apparel Item 1474,Apparel,Brand169,2050.49,2024-06-23
+P11475,Electronics Item 1475,Electronics,Brand137,1668.81,2025-07-07
+P11476,Toys Item 1476,Toys,Brand57,3354.59,2022-08-07
+P11477,Toys Item 1477,Toys,Brand100,4048.84,2023-11-03
+P11478,Toys Item 1478,Toys,Brand45,3823.31,2024-11-03
+P11479,Apparel Item 1479,Apparel,Brand152,3999.18,2024-01-17
+P11480,Toys Item 1480,Toys,Brand189,2206.14,2021-12-01
+P11481,Electronics Item 1481,Electronics,Brand152,4098.28,2025-09-02
+P11482,Sports Item 1482,Sports,Brand180,645.03,2023-11-09
+P11483,Beauty Item 1483,Beauty,Brand145,2745.22,2025-01-11
+P11484,Beauty Item 1484,Beauty,Brand49,78.51,2023-01-25
+P11485,Beauty Item 1485,Beauty,Brand80,1656.7,2024-11-04
+P11486,Home & Kitchen Item 1486,Home & Kitchen,Brand10,1863.98,2025-04-28
+P11487,Grocery Item 1487,Grocery,Brand60,2011.05,2022-06-15
+P11488,Apparel Item 1488,Apparel,Brand6,3492.56,2022-11-16
+P11489,Home & Kitchen Item 1489,Home & Kitchen,Brand1,1973.36,2023-12-20
+P11490,Beauty Item 1490,Beauty,Brand52,2271.03,2025-02-04
+P11491,Electronics Item 1491,Electronics,Brand184,1225.84,2024-10-31
+P11492,Toys Item 1492,Toys,Brand83,1897.6,2025-06-30
+P11493,Grocery Item 1493,Grocery,Brand38,1174.98,2022-07-16
+P11494,Sports Item 1494,Sports,Brand37,412.32,2025-03-16
+P11495,Toys Item 1495,Toys,Brand135,3037.07,2023-10-13
+P11496,Grocery Item 1496,Grocery,Brand96,3357.65,2021-11-17
+P11497,Sports Item 1497,Sports,Brand102,3116.48,2022-07-17
+P11498,Grocery Item 1498,Grocery,Brand87,2344.3,2024-02-19
+P11499,Electronics Item 1499,Electronics,Brand35,1929.94,2024-12-11
+P11500,Sports Item 1500,Sports,Brand112,4323.5,2022-03-30
+P11501,Home & Kitchen Item 1501,Home & Kitchen,Brand167,2619.45,2024-01-19
+P11502,Apparel Item 1502,Apparel,Brand182,2421.95,2022-09-05
+P11503,Sports Item 1503,Sports,Brand158,176.93,2023-10-30
+P11504,Apparel Item 1504,Apparel,Brand171,1739.18,2022-07-11
+P11505,Toys Item 1505,Toys,Brand45,1931.97,2023-09-16
+P11506,Electronics Item 1506,Electronics,Brand188,2024.17,2021-12-19
+P11507,Electronics Item 1507,Electronics,Brand33,2921.85,2024-10-31
+P11508,Sports Item 1508,Sports,Brand1,2691.33,2021-11-22
+P11509,Beauty Item 1509,Beauty,Brand101,3059.13,2022-08-24
+P11510,Grocery Item 1510,Grocery,Brand47,3836.17,2022-06-14
+P11511,Electronics Item 1511,Electronics,Brand157,4074.28,2024-08-03
+P11512,Sports Item 1512,Sports,Brand145,3604.71,2025-03-30
+P11513,Home & Kitchen Item 1513,Home & Kitchen,Brand37,4779.84,2023-12-21
+P11514,Sports Item 1514,Sports,Brand20,140.25,2024-06-29
+P11515,Electronics Item 1515,Electronics,Brand82,1019.1,2024-11-20
+P11516,Sports Item 1516,Sports,Brand23,87.44,2021-11-08
+P11517,Sports Item 1517,Sports,Brand164,3255.0,2021-09-27
+P11518,Electronics Item 1518,Electronics,Brand115,4495.25,2025-10-06
+P11519,Electronics Item 1519,Electronics,Brand54,1255.24,2024-06-05
+P11520,Sports Item 1520,Sports,Brand18,4638.82,2023-11-12
+P11521,Electronics Item 1521,Electronics,Brand28,348.32,2021-10-15
+P11522,Grocery Item 1522,Grocery,Brand13,4675.46,2023-08-31
+P11523,Home & Kitchen Item 1523,Home & Kitchen,Brand188,1790.53,2023-06-23
+P11524,Apparel Item 1524,Apparel,Brand106,552.03,2023-01-24
+P11525,Home & Kitchen Item 1525,Home & Kitchen,Brand90,2455.07,2022-10-07
+P11526,Home & Kitchen Item 1526,Home & Kitchen,Brand26,1321.04,2023-02-21
+P11527,Toys Item 1527,Toys,Brand148,1460.12,2022-03-06
+P11528,Toys Item 1528,Toys,Brand176,1571.09,2024-07-25
+P11529,Apparel Item 1529,Apparel,Brand116,4024.98,2025-06-01
+P11530,Toys Item 1530,Toys,Brand9,2718.85,2024-03-05
+P11531,Grocery Item 1531,Grocery,Brand82,1590.97,2024-05-13
+P11532,Grocery Item 1532,Grocery,Brand19,3071.15,2023-11-29
+P11533,Apparel Item 1533,Apparel,Brand97,3594.95,2024-12-04
+P11534,Sports Item 1534,Sports,Brand20,1399.49,2022-10-05
+P11535,Grocery Item 1535,Grocery,Brand87,2097.07,2022-07-01
+P11536,Beauty Item 1536,Beauty,Brand124,653.34,2021-11-17
+P11537,Grocery Item 1537,Grocery,Brand111,946.69,2022-03-01
+P11538,Apparel Item 1538,Apparel,Brand156,3421.53,2023-05-24
+P11539,Apparel Item 1539,Apparel,Brand14,948.12,2025-04-05
+P11540,Electronics Item 1540,Electronics,Brand53,2649.56,2024-10-05
+P11541,Home & Kitchen Item 1541,Home & Kitchen,Brand179,3559.78,2022-09-21
+P11542,Sports Item 1542,Sports,Brand187,579.04,2022-10-19
+P11543,Electronics Item 1543,Electronics,Brand170,2858.2,2024-04-01
+P11544,Electronics Item 1544,Electronics,Brand61,1319.99,2025-04-16
+P11545,Grocery Item 1545,Grocery,Brand101,4816.49,2022-08-16
+P11546,Beauty Item 1546,Beauty,Brand126,2443.55,2024-12-19
+P11547,Grocery Item 1547,Grocery,Brand93,4039.66,2025-10-22
+P11548,Home & Kitchen Item 1548,Home & Kitchen,Brand23,2773.62,2024-03-05
+P11549,Toys Item 1549,Toys,Brand170,264.89,2022-04-28
+P11550,Beauty Item 1550,Beauty,Brand123,3184.1,2024-09-16
+P11551,Grocery Item 1551,Grocery,Brand7,4759.45,2024-09-01
+P11552,Apparel Item 1552,Apparel,Brand164,3027.98,2024-03-11
+P11553,Grocery Item 1553,Grocery,Brand122,4104.98,2025-03-07
+P11554,Electronics Item 1554,Electronics,Brand102,4426.82,2023-03-10
+P11555,Home & Kitchen Item 1555,Home & Kitchen,Brand170,1178.99,2024-05-05
+P11556,Grocery Item 1556,Grocery,Brand165,1099.62,2022-10-11
+P11557,Home & Kitchen Item 1557,Home & Kitchen,Brand48,3074.36,2023-10-01
+P11558,Home & Kitchen Item 1558,Home & Kitchen,Brand95,2084.59,2024-10-12
+P11559,Home & Kitchen Item 1559,Home & Kitchen,Brand12,4207.31,2024-05-08
+P11560,Home & Kitchen Item 1560,Home & Kitchen,Brand120,4505.11,2024-05-08
+P11561,Apparel Item 1561,Apparel,Brand69,1799.44,2022-08-31
+P11562,Grocery Item 1562,Grocery,Brand39,1222.51,2021-12-03
+P11563,Sports Item 1563,Sports,Brand25,3913.6,2025-05-07
+P11564,Sports Item 1564,Sports,Brand89,1410.29,2022-10-17
+P11565,Home & Kitchen Item 1565,Home & Kitchen,Brand194,4121.94,2022-07-10
+P11566,Apparel Item 1566,Apparel,Brand142,2147.5,2025-06-27
+P11567,Toys Item 1567,Toys,Brand100,3354.37,2022-11-24
+P11568,Home & Kitchen Item 1568,Home & Kitchen,Brand138,522.9,2021-12-22
+P11569,Toys Item 1569,Toys,Brand122,3138.1,2022-08-14
+P11570,Apparel Item 1570,Apparel,Brand122,2286.25,2024-02-25
+P11571,Grocery Item 1571,Grocery,Brand102,2953.71,2021-10-28
+P11572,Grocery Item 1572,Grocery,Brand129,881.67,2022-08-17
+P11573,Beauty Item 1573,Beauty,Brand147,3697.53,2022-01-11
+P11574,Beauty Item 1574,Beauty,Brand38,4320.85,2025-02-25
+P11575,Toys Item 1575,Toys,Brand115,1122.86,2024-11-09
+P11576,Apparel Item 1576,Apparel,Brand55,523.79,2024-09-30
+P11577,Apparel Item 1577,Apparel,Brand11,167.01,2023-06-15
+P11578,Grocery Item 1578,Grocery,Brand175,3227.76,2023-05-22
+P11579,Apparel Item 1579,Apparel,Brand161,3055.12,2024-12-31
+P11580,Toys Item 1580,Toys,Brand153,2756.15,2024-05-19
+P11581,Electronics Item 1581,Electronics,Brand187,1198.14,2025-06-14
+P11582,Grocery Item 1582,Grocery,Brand100,1984.98,2022-09-16
+P11583,Home & Kitchen Item 1583,Home & Kitchen,Brand142,2992.66,2024-01-01
+P11584,Toys Item 1584,Toys,Brand71,2509.0,2022-11-30
+P11585,Home & Kitchen Item 1585,Home & Kitchen,Brand4,4939.54,2021-11-25
+P11586,Beauty Item 1586,Beauty,Brand151,725.38,2022-11-24
+P11587,Toys Item 1587,Toys,Brand108,3490.97,2025-03-13
+P11588,Home & Kitchen Item 1588,Home & Kitchen,Brand39,2051.38,2024-12-30
+P11589,Beauty Item 1589,Beauty,Brand151,2169.59,2022-07-24
+P11590,Toys Item 1590,Toys,Brand26,3602.11,2025-03-27
+P11591,Beauty Item 1591,Beauty,Brand200,3477.56,2025-04-06
+P11592,Toys Item 1592,Toys,Brand74,4956.72,2022-10-29
+P11593,Electronics Item 1593,Electronics,Brand106,685.55,2024-05-07
+P11594,Home & Kitchen Item 1594,Home & Kitchen,Brand168,565.34,2023-02-08
+P11595,Beauty Item 1595,Beauty,Brand156,3635.48,2023-03-06
+P11596,Grocery Item 1596,Grocery,Brand45,2913.02,2024-04-13
+P11597,Home & Kitchen Item 1597,Home & Kitchen,Brand37,1407.1,2022-05-12
+P11598,Beauty Item 1598,Beauty,Brand175,443.13,2021-12-09
+P11599,Home & Kitchen Item 1599,Home & Kitchen,Brand10,474.01,2023-08-11
+P11600,Electronics Item 1600,Electronics,Brand177,4476.24,2024-06-30
+P11601,Grocery Item 1601,Grocery,Brand191,999.74,2023-03-01
+P11602,Electronics Item 1602,Electronics,Brand96,1650.69,2025-09-18
+P11603,Electronics Item 1603,Electronics,Brand78,1171.95,2024-02-01
+P11604,Electronics Item 1604,Electronics,Brand126,1807.23,2021-12-04
+P11605,Sports Item 1605,Sports,Brand26,393.65,2024-07-20
+P11606,Apparel Item 1606,Apparel,Brand77,2619.35,2023-05-06
+P11607,Toys Item 1607,Toys,Brand83,384.68,2024-04-26
+P11608,Sports Item 1608,Sports,Brand107,4011.76,2022-06-09
+P11609,Sports Item 1609,Sports,Brand23,1206.87,2024-10-10
+P11610,Home & Kitchen Item 1610,Home & Kitchen,Brand55,2723.06,2023-07-19
+P11611,Sports Item 1611,Sports,Brand125,4406.39,2022-12-07
+P11612,Toys Item 1612,Toys,Brand96,3271.84,2025-07-06
+P11613,Beauty Item 1613,Beauty,Brand41,2688.14,2025-06-17
+P11614,Electronics Item 1614,Electronics,Brand182,1655.45,2022-12-27
+P11615,Home & Kitchen Item 1615,Home & Kitchen,Brand35,1698.36,2022-11-21
+P11616,Beauty Item 1616,Beauty,Brand8,3363.96,2024-11-08
+P11617,Apparel Item 1617,Apparel,Brand52,4970.99,2025-07-03
+P11618,Apparel Item 1618,Apparel,Brand9,3326.1,2023-04-09
+P11619,Grocery Item 1619,Grocery,Brand93,2811.03,2021-11-16
+P11620,Apparel Item 1620,Apparel,Brand71,3666.72,2023-10-06
+P11621,Toys Item 1621,Toys,Brand119,2352.77,2022-12-30
+P11622,Home & Kitchen Item 1622,Home & Kitchen,Brand163,347.7,2025-02-18
+P11623,Sports Item 1623,Sports,Brand8,2833.37,2024-06-21
+P11624,Electronics Item 1624,Electronics,Brand126,4790.25,2022-07-01
+P11625,Home & Kitchen Item 1625,Home & Kitchen,Brand46,917.75,2023-03-03
+P11626,Beauty Item 1626,Beauty,Brand142,3465.52,2023-11-13
+P11627,Electronics Item 1627,Electronics,Brand42,1044.62,2024-05-18
+P11628,Sports Item 1628,Sports,Brand177,2702.35,2025-04-27
+P11629,Electronics Item 1629,Electronics,Brand8,528.55,2023-08-30
+P11630,Grocery Item 1630,Grocery,Brand42,2279.34,2022-08-15
+P11631,Toys Item 1631,Toys,Brand55,3793.01,2024-08-02
+P11632,Sports Item 1632,Sports,Brand58,1770.48,2022-01-11
+P11633,Apparel Item 1633,Apparel,Brand69,3341.31,2022-03-05
+P11634,Home & Kitchen Item 1634,Home & Kitchen,Brand132,3987.48,2025-09-18
+P11635,Toys Item 1635,Toys,Brand200,4639.53,2022-01-01
+P11636,Grocery Item 1636,Grocery,Brand122,1211.48,2025-02-01
+P11637,Sports Item 1637,Sports,Brand45,2026.61,2022-06-16
+P11638,Toys Item 1638,Toys,Brand3,804.46,2024-07-28
+P11639,Electronics Item 1639,Electronics,Brand156,4962.79,2024-02-12
+P11640,Sports Item 1640,Sports,Brand182,4638.65,2022-03-23
+P11641,Electronics Item 1641,Electronics,Brand109,2722.79,2023-09-19
+P11642,Toys Item 1642,Toys,Brand90,4218.06,2023-04-03
+P11643,Electronics Item 1643,Electronics,Brand56,2628.74,2023-03-19
+P11644,Electronics Item 1644,Electronics,Brand174,3136.75,2022-11-28
+P11645,Toys Item 1645,Toys,Brand160,491.17,2023-08-08
+P11646,Beauty Item 1646,Beauty,Brand27,3788.59,2025-10-14
+P11647,Beauty Item 1647,Beauty,Brand170,682.18,2023-09-24
+P11648,Beauty Item 1648,Beauty,Brand166,4139.03,2022-07-01
+P11649,Beauty Item 1649,Beauty,Brand73,3921.04,2024-02-26
+P11650,Sports Item 1650,Sports,Brand28,3558.29,2023-02-16
+P11651,Grocery Item 1651,Grocery,Brand87,228.99,2024-04-11
+P11652,Sports Item 1652,Sports,Brand84,1550.49,2024-04-10
+P11653,Electronics Item 1653,Electronics,Brand168,1352.41,2021-11-03
+P11654,Sports Item 1654,Sports,Brand77,1832.68,2024-10-09
+P11655,Apparel Item 1655,Apparel,Brand133,483.83,2024-06-24
+P11656,Grocery Item 1656,Grocery,Brand154,4687.94,2023-07-25
+P11657,Sports Item 1657,Sports,Brand82,2791.32,2022-01-04
+P11658,Apparel Item 1658,Apparel,Brand185,1562.35,2025-09-07
+P11659,Sports Item 1659,Sports,Brand128,2015.06,2024-03-03
+P11660,Electronics Item 1660,Electronics,Brand108,2263.65,2023-07-24
+P11661,Home & Kitchen Item 1661,Home & Kitchen,Brand189,3022.94,2025-08-18
+P11662,Beauty Item 1662,Beauty,Brand182,2602.61,2022-08-15
+P11663,Toys Item 1663,Toys,Brand49,4600.99,2023-11-27
+P11664,Sports Item 1664,Sports,Brand183,2509.97,2024-07-31
+P11665,Sports Item 1665,Sports,Brand137,4961.18,2022-04-01
+P11666,Toys Item 1666,Toys,Brand122,4264.55,2022-01-23
+P11667,Electronics Item 1667,Electronics,Brand130,1082.13,2024-02-23
+P11668,Toys Item 1668,Toys,Brand44,4656.45,2022-02-21
+P11669,Beauty Item 1669,Beauty,Brand47,626.01,2024-03-07
+P11670,Grocery Item 1670,Grocery,Brand121,4096.38,2025-02-09
+P11671,Sports Item 1671,Sports,Brand67,1934.09,2021-10-05
+P11672,Toys Item 1672,Toys,Brand144,4395.97,2024-10-20
+P11673,Sports Item 1673,Sports,Brand86,4346.88,2022-02-27
+P11674,Grocery Item 1674,Grocery,Brand57,4039.33,2023-11-02
+P11675,Apparel Item 1675,Apparel,Brand191,3960.65,2024-02-09
+P11676,Home & Kitchen Item 1676,Home & Kitchen,Brand85,1558.16,2023-09-29
+P11677,Electronics Item 1677,Electronics,Brand150,450.55,2024-03-06
+P11678,Home & Kitchen Item 1678,Home & Kitchen,Brand31,2044.75,2023-03-11
+P11679,Grocery Item 1679,Grocery,Brand163,908.95,2022-07-22
+P11680,Beauty Item 1680,Beauty,Brand159,3490.01,2025-06-06
+P11681,Home & Kitchen Item 1681,Home & Kitchen,Brand50,1763.19,2023-01-09
+P11682,Grocery Item 1682,Grocery,Brand175,4879.27,2023-09-09
+P11683,Beauty Item 1683,Beauty,Brand77,3222.81,2023-07-06
+P11684,Grocery Item 1684,Grocery,Brand39,4121.28,2025-01-21
+P11685,Apparel Item 1685,Apparel,Brand88,706.0,2023-07-14
+P11686,Beauty Item 1686,Beauty,Brand118,4316.97,2025-01-09
+P11687,Electronics Item 1687,Electronics,Brand184,4617.65,2024-10-25
+P11688,Toys Item 1688,Toys,Brand21,2460.96,2023-02-04
+P11689,Electronics Item 1689,Electronics,Brand162,3050.95,2024-11-01
+P11690,Electronics Item 1690,Electronics,Brand163,3835.81,2025-07-03
+P11691,Grocery Item 1691,Grocery,Brand116,915.45,2024-04-17
+P11692,Apparel Item 1692,Apparel,Brand195,2537.7,2024-11-18
+P11693,Beauty Item 1693,Beauty,Brand196,2023.38,2024-12-09
+P11694,Home & Kitchen Item 1694,Home & Kitchen,Brand196,774.55,2025-05-02
+P11695,Apparel Item 1695,Apparel,Brand158,1869.3,2023-05-25
+P11696,Sports Item 1696,Sports,Brand110,387.45,2023-07-26
+P11697,Home & Kitchen Item 1697,Home & Kitchen,Brand123,177.77,2023-09-05
+P11698,Grocery Item 1698,Grocery,Brand10,719.07,2022-11-01
+P11699,Apparel Item 1699,Apparel,Brand188,4817.42,2023-09-26
+P11700,Grocery Item 1700,Grocery,Brand83,2770.17,2022-11-07
+P11701,Apparel Item 1701,Apparel,Brand5,4830.82,2022-01-13
+P11702,Grocery Item 1702,Grocery,Brand161,2190.86,2024-06-07
+P11703,Apparel Item 1703,Apparel,Brand178,1593.49,2023-11-24
+P11704,Electronics Item 1704,Electronics,Brand34,2555.4,2025-04-02
+P11705,Home & Kitchen Item 1705,Home & Kitchen,Brand129,2225.58,2022-07-12
+P11706,Electronics Item 1706,Electronics,Brand43,573.04,2025-06-18
+P11707,Toys Item 1707,Toys,Brand12,3222.09,2024-02-27
+P11708,Electronics Item 1708,Electronics,Brand117,1119.39,2021-09-30
+P11709,Beauty Item 1709,Beauty,Brand153,3116.96,2022-11-21
+P11710,Electronics Item 1710,Electronics,Brand112,3268.5,2021-12-23
+P11711,Apparel Item 1711,Apparel,Brand88,802.52,2023-01-30
+P11712,Electronics Item 1712,Electronics,Brand193,353.68,2024-10-09
+P11713,Apparel Item 1713,Apparel,Brand104,3914.77,2025-09-20
+P11714,Apparel Item 1714,Apparel,Brand58,2326.01,2021-10-01
+P11715,Apparel Item 1715,Apparel,Brand55,337.91,2025-09-15
+P11716,Beauty Item 1716,Beauty,Brand130,4974.59,2024-11-17
+P11717,Grocery Item 1717,Grocery,Brand94,336.01,2021-11-03
+P11718,Sports Item 1718,Sports,Brand10,3490.42,2023-09-22
+P11719,Sports Item 1719,Sports,Brand66,4919.21,2022-10-30
+P11720,Beauty Item 1720,Beauty,Brand13,1233.94,2022-07-01
+P11721,Grocery Item 1721,Grocery,Brand170,754.13,2025-03-22
+P11722,Sports Item 1722,Sports,Brand6,650.86,2025-07-23
+P11723,Sports Item 1723,Sports,Brand30,1551.21,2023-06-29
+P11724,Home & Kitchen Item 1724,Home & Kitchen,Brand98,550.18,2025-02-18
+P11725,Beauty Item 1725,Beauty,Brand65,3476.2,2023-03-03
+P11726,Sports Item 1726,Sports,Brand40,358.34,2024-09-04
+P11727,Sports Item 1727,Sports,Brand176,2571.64,2022-04-18
+P11728,Grocery Item 1728,Grocery,Brand78,4983.65,2023-06-21
+P11729,Sports Item 1729,Sports,Brand26,4079.15,2022-02-11
+P11730,Beauty Item 1730,Beauty,Brand70,3095.34,2022-05-03
+P11731,Beauty Item 1731,Beauty,Brand180,1565.96,2025-01-22
+P11732,Home & Kitchen Item 1732,Home & Kitchen,Brand27,3138.28,2022-12-17
+P11733,Sports Item 1733,Sports,Brand159,2658.86,2025-03-02
+P11734,Electronics Item 1734,Electronics,Brand30,2159.11,2025-03-26
+P11735,Home & Kitchen Item 1735,Home & Kitchen,Brand51,697.02,2022-05-31
+P11736,Apparel Item 1736,Apparel,Brand200,4438.69,2024-05-09
+P11737,Toys Item 1737,Toys,Brand134,2276.43,2024-09-11
+P11738,Electronics Item 1738,Electronics,Brand181,1013.38,2023-07-13
+P11739,Electronics Item 1739,Electronics,Brand42,1870.41,2025-08-10
+P11740,Beauty Item 1740,Beauty,Brand128,2099.94,2024-08-30
+P11741,Sports Item 1741,Sports,Brand124,4146.31,2023-12-22
+P11742,Apparel Item 1742,Apparel,Brand1,3681.39,2025-10-03
+P11743,Sports Item 1743,Sports,Brand23,3858.06,2025-03-17
+P11744,Toys Item 1744,Toys,Brand147,104.6,2022-01-28
+P11745,Home & Kitchen Item 1745,Home & Kitchen,Brand39,2109.96,2025-04-28
+P11746,Toys Item 1746,Toys,Brand131,2432.65,2025-05-29
+P11747,Sports Item 1747,Sports,Brand186,145.0,2025-04-05
+P11748,Electronics Item 1748,Electronics,Brand165,1336.08,2024-07-13
+P11749,Home & Kitchen Item 1749,Home & Kitchen,Brand76,3813.43,2024-05-07
+P11750,Home & Kitchen Item 1750,Home & Kitchen,Brand13,728.69,2025-04-08
+P11751,Toys Item 1751,Toys,Brand45,2699.79,2025-08-10
+P11752,Toys Item 1752,Toys,Brand75,1115.25,2023-10-23
+P11753,Toys Item 1753,Toys,Brand174,110.0,2024-01-28
+P11754,Home & Kitchen Item 1754,Home & Kitchen,Brand190,1243.95,2025-03-06
+P11755,Grocery Item 1755,Grocery,Brand195,4880.58,2025-07-28
+P11756,Grocery Item 1756,Grocery,Brand36,4017.61,2022-02-09
+P11757,Sports Item 1757,Sports,Brand44,4799.9,2023-12-26
+P11758,Electronics Item 1758,Electronics,Brand113,2464.88,2022-05-05
+P11759,Electronics Item 1759,Electronics,Brand188,593.19,2025-04-22
+P11760,Electronics Item 1760,Electronics,Brand88,2762.4,2024-10-20
+P11761,Grocery Item 1761,Grocery,Brand103,2299.17,2023-08-02
+P11762,Home & Kitchen Item 1762,Home & Kitchen,Brand70,4229.57,2023-09-01
+P11763,Sports Item 1763,Sports,Brand123,535.51,2023-06-19
+P11764,Sports Item 1764,Sports,Brand43,2466.79,2025-03-12
+P11765,Apparel Item 1765,Apparel,Brand179,792.74,2021-10-03
+P11766,Grocery Item 1766,Grocery,Brand41,1657.15,2025-03-31
+P11767,Home & Kitchen Item 1767,Home & Kitchen,Brand152,3699.92,2023-02-14
+P11768,Toys Item 1768,Toys,Brand146,2406.29,2022-01-09
+P11769,Home & Kitchen Item 1769,Home & Kitchen,Brand47,1910.65,2022-05-27
+P11770,Home & Kitchen Item 1770,Home & Kitchen,Brand200,2002.66,2023-10-26
+P11771,Beauty Item 1771,Beauty,Brand8,2324.26,2021-12-28
+P11772,Toys Item 1772,Toys,Brand187,3935.83,2025-02-04
+P11773,Home & Kitchen Item 1773,Home & Kitchen,Brand125,4465.82,2025-03-12
+P11774,Home & Kitchen Item 1774,Home & Kitchen,Brand113,4778.91,2025-07-27
+P11775,Grocery Item 1775,Grocery,Brand67,3945.17,2022-02-26
+P11776,Electronics Item 1776,Electronics,Brand4,1611.26,2021-11-17
+P11777,Toys Item 1777,Toys,Brand174,3456.27,2022-11-20
+P11778,Toys Item 1778,Toys,Brand191,2216.14,2022-08-06
+P11779,Sports Item 1779,Sports,Brand145,1310.62,2024-07-28
+P11780,Sports Item 1780,Sports,Brand87,4212.31,2022-12-01
+P11781,Beauty Item 1781,Beauty,Brand177,240.21,2021-11-25
+P11782,Beauty Item 1782,Beauty,Brand25,4513.72,2023-05-27
+P11783,Sports Item 1783,Sports,Brand187,2334.31,2024-06-07
+P11784,Home & Kitchen Item 1784,Home & Kitchen,Brand89,3204.15,2022-02-08
+P11785,Sports Item 1785,Sports,Brand165,3313.8,2023-09-02
+P11786,Apparel Item 1786,Apparel,Brand143,4480.83,2022-05-23
+P11787,Grocery Item 1787,Grocery,Brand3,3201.51,2022-03-22
+P11788,Apparel Item 1788,Apparel,Brand130,3088.97,2023-03-13
+P11789,Toys Item 1789,Toys,Brand127,379.93,2024-11-25
+P11790,Grocery Item 1790,Grocery,Brand193,2616.12,2023-01-27
+P11791,Electronics Item 1791,Electronics,Brand62,793.34,2023-12-22
+P11792,Electronics Item 1792,Electronics,Brand13,3700.3,2022-12-26
+P11793,Apparel Item 1793,Apparel,Brand141,2585.5,2022-03-22
+P11794,Home & Kitchen Item 1794,Home & Kitchen,Brand104,3417.13,2024-07-05
+P11795,Grocery Item 1795,Grocery,Brand118,256.28,2023-05-04
+P11796,Toys Item 1796,Toys,Brand147,469.72,2023-04-26
+P11797,Grocery Item 1797,Grocery,Brand128,3595.8,2023-04-28
+P11798,Electronics Item 1798,Electronics,Brand31,406.82,2023-01-15
+P11799,Sports Item 1799,Sports,Brand168,402.72,2025-09-23
+P11800,Grocery Item 1800,Grocery,Brand104,109.94,2023-07-08
+P11801,Grocery Item 1801,Grocery,Brand143,4784.68,2022-10-01
+P11802,Grocery Item 1802,Grocery,Brand24,3700.67,2022-06-10
+P11803,Beauty Item 1803,Beauty,Brand164,1798.59,2024-02-14
+P11804,Beauty Item 1804,Beauty,Brand144,1517.85,2024-09-01
+P11805,Sports Item 1805,Sports,Brand172,1781.03,2023-04-09
+P11806,Electronics Item 1806,Electronics,Brand94,3884.53,2025-07-10
+P11807,Toys Item 1807,Toys,Brand58,3323.78,2023-04-13
+P11808,Electronics Item 1808,Electronics,Brand144,966.72,2022-05-09
+P11809,Beauty Item 1809,Beauty,Brand122,911.84,2021-10-23
+P11810,Sports Item 1810,Sports,Brand94,537.06,2021-10-24
+P11811,Home & Kitchen Item 1811,Home & Kitchen,Brand30,3318.5,2025-04-13
+P11812,Toys Item 1812,Toys,Brand169,3833.64,2024-08-01
+P11813,Grocery Item 1813,Grocery,Brand88,1361.98,2023-11-02
+P11814,Toys Item 1814,Toys,Brand163,153.68,2024-03-11
+P11815,Beauty Item 1815,Beauty,Brand134,456.75,2023-09-25
+P11816,Sports Item 1816,Sports,Brand28,4840.91,2025-07-28
+P11817,Apparel Item 1817,Apparel,Brand127,1512.45,2025-01-15
+P11818,Toys Item 1818,Toys,Brand184,3857.65,2021-10-13
+P11819,Home & Kitchen Item 1819,Home & Kitchen,Brand28,3142.08,2024-05-27
+P11820,Beauty Item 1820,Beauty,Brand51,1940.6,2024-10-10
+P11821,Grocery Item 1821,Grocery,Brand101,1068.15,2024-08-14
+P11822,Home & Kitchen Item 1822,Home & Kitchen,Brand49,650.86,2021-10-23
+P11823,Electronics Item 1823,Electronics,Brand28,3094.31,2023-07-04
+P11824,Grocery Item 1824,Grocery,Brand163,3884.44,2022-01-22
+P11825,Beauty Item 1825,Beauty,Brand32,3237.33,2023-04-21
+P11826,Home & Kitchen Item 1826,Home & Kitchen,Brand169,2675.0,2022-07-11
+P11827,Beauty Item 1827,Beauty,Brand35,257.66,2023-01-12
+P11828,Grocery Item 1828,Grocery,Brand136,4844.02,2025-07-22
+P11829,Beauty Item 1829,Beauty,Brand111,4003.64,2022-07-19
+P11830,Home & Kitchen Item 1830,Home & Kitchen,Brand131,1499.47,2024-11-01
+P11831,Sports Item 1831,Sports,Brand149,4900.85,2024-11-08
+P11832,Sports Item 1832,Sports,Brand33,3029.31,2025-03-31
+P11833,Home & Kitchen Item 1833,Home & Kitchen,Brand169,2932.99,2022-06-18
+P11834,Beauty Item 1834,Beauty,Brand83,3752.96,2023-01-01
+P11835,Home & Kitchen Item 1835,Home & Kitchen,Brand108,4068.26,2022-05-31
+P11836,Sports Item 1836,Sports,Brand196,3299.57,2024-06-08
+P11837,Electronics Item 1837,Electronics,Brand102,684.07,2023-11-27
+P11838,Electronics Item 1838,Electronics,Brand116,1724.42,2025-01-29
+P11839,Apparel Item 1839,Apparel,Brand106,4644.01,2022-06-14
+P11840,Sports Item 1840,Sports,Brand192,1161.85,2022-12-15
+P11841,Electronics Item 1841,Electronics,Brand180,1892.23,2022-10-04
+P11842,Toys Item 1842,Toys,Brand81,2188.78,2021-11-02
+P11843,Sports Item 1843,Sports,Brand142,2225.05,2022-04-13
+P11844,Apparel Item 1844,Apparel,Brand52,3084.05,2024-08-26
+P11845,Beauty Item 1845,Beauty,Brand183,4718.23,2024-03-13
+P11846,Sports Item 1846,Sports,Brand89,1241.43,2022-01-21
+P11847,Apparel Item 1847,Apparel,Brand182,651.43,2022-03-08
+P11848,Apparel Item 1848,Apparel,Brand129,1027.48,2022-10-14
+P11849,Sports Item 1849,Sports,Brand164,4440.28,2024-01-08
+P11850,Sports Item 1850,Sports,Brand30,3246.76,2023-11-08
+P11851,Beauty Item 1851,Beauty,Brand123,1465.24,2022-07-24
+P11852,Beauty Item 1852,Beauty,Brand171,4088.94,2021-11-05
+P11853,Home & Kitchen Item 1853,Home & Kitchen,Brand173,4313.78,2022-11-01
+P11854,Electronics Item 1854,Electronics,Brand109,4240.25,2025-10-03
+P11855,Beauty Item 1855,Beauty,Brand28,4598.69,2025-09-08
+P11856,Home & Kitchen Item 1856,Home & Kitchen,Brand38,1298.59,2025-07-13
+P11857,Sports Item 1857,Sports,Brand15,3787.46,2024-09-15
+P11858,Electronics Item 1858,Electronics,Brand193,2329.67,2024-12-04
+P11859,Electronics Item 1859,Electronics,Brand175,4217.89,2024-06-03
+P11860,Apparel Item 1860,Apparel,Brand16,3656.03,2021-12-15
+P11861,Toys Item 1861,Toys,Brand76,3893.41,2024-09-07
+P11862,Toys Item 1862,Toys,Brand139,3298.0,2025-08-24
+P11863,Electronics Item 1863,Electronics,Brand116,928.27,2025-04-03
+P11864,Beauty Item 1864,Beauty,Brand173,2747.88,2022-09-05
+P11865,Toys Item 1865,Toys,Brand58,4924.12,2022-03-14
+P11866,Beauty Item 1866,Beauty,Brand100,4690.07,2024-06-30
+P11867,Beauty Item 1867,Beauty,Brand179,263.71,2024-03-19
+P11868,Sports Item 1868,Sports,Brand171,865.83,2025-07-25
+P11869,Home & Kitchen Item 1869,Home & Kitchen,Brand100,702.06,2023-06-29
+P11870,Toys Item 1870,Toys,Brand176,3643.6,2024-01-28
+P11871,Beauty Item 1871,Beauty,Brand14,4098.04,2025-10-03
+P11872,Sports Item 1872,Sports,Brand65,1106.88,2024-09-09
+P11873,Beauty Item 1873,Beauty,Brand200,2553.97,2023-05-06
+P11874,Toys Item 1874,Toys,Brand58,4211.48,2022-04-11
+P11875,Sports Item 1875,Sports,Brand182,3677.37,2022-03-13
+P11876,Electronics Item 1876,Electronics,Brand194,2734.07,2022-07-12
+P11877,Beauty Item 1877,Beauty,Brand190,2972.22,2022-06-12
+P11878,Apparel Item 1878,Apparel,Brand199,2566.38,2021-10-06
+P11879,Apparel Item 1879,Apparel,Brand76,1522.86,2023-04-24
+P11880,Apparel Item 1880,Apparel,Brand175,2846.86,2025-05-30
+P11881,Apparel Item 1881,Apparel,Brand45,3459.98,2022-12-12
+P11882,Grocery Item 1882,Grocery,Brand97,4372.95,2025-08-07
+P11883,Home & Kitchen Item 1883,Home & Kitchen,Brand72,3199.64,2022-09-16
+P11884,Electronics Item 1884,Electronics,Brand34,3817.55,2024-12-04
+P11885,Beauty Item 1885,Beauty,Brand66,842.35,2025-10-18
+P11886,Electronics Item 1886,Electronics,Brand120,2334.71,2021-11-06
+P11887,Apparel Item 1887,Apparel,Brand11,96.19,2024-12-19
+P11888,Electronics Item 1888,Electronics,Brand153,1271.06,2025-07-17
+P11889,Toys Item 1889,Toys,Brand161,3645.99,2022-05-18
+P11890,Toys Item 1890,Toys,Brand170,4959.46,2024-02-21
+P11891,Home & Kitchen Item 1891,Home & Kitchen,Brand147,540.93,2022-09-29
+P11892,Electronics Item 1892,Electronics,Brand19,2037.4,2021-11-10
+P11893,Electronics Item 1893,Electronics,Brand135,4010.35,2024-08-05
+P11894,Apparel Item 1894,Apparel,Brand134,1059.98,2025-06-12
+P11895,Toys Item 1895,Toys,Brand130,2797.67,2024-12-07
+P11896,Home & Kitchen Item 1896,Home & Kitchen,Brand140,3678.7,2022-10-26
+P11897,Home & Kitchen Item 1897,Home & Kitchen,Brand24,3099.13,2023-11-14
+P11898,Apparel Item 1898,Apparel,Brand55,980.72,2022-02-09
+P11899,Electronics Item 1899,Electronics,Brand85,1809.15,2023-10-22
+P11900,Electronics Item 1900,Electronics,Brand56,3929.77,2022-05-12
+P11901,Beauty Item 1901,Beauty,Brand122,2793.42,2022-09-06
+P11902,Toys Item 1902,Toys,Brand193,75.89,2022-03-10
+P11903,Grocery Item 1903,Grocery,Brand30,3816.9,2022-01-29
+P11904,Electronics Item 1904,Electronics,Brand115,224.79,2024-06-24
+P11905,Sports Item 1905,Sports,Brand158,3741.38,2022-05-06
+P11906,Apparel Item 1906,Apparel,Brand11,1052.28,2022-01-01
+P11907,Electronics Item 1907,Electronics,Brand98,4792.46,2025-03-11
+P11908,Home & Kitchen Item 1908,Home & Kitchen,Brand66,1871.31,2022-10-19
+P11909,Sports Item 1909,Sports,Brand73,1668.31,2025-09-09
+P11910,Beauty Item 1910,Beauty,Brand198,787.0,2023-09-23
+P11911,Beauty Item 1911,Beauty,Brand131,1562.74,2023-05-01
+P11912,Home & Kitchen Item 1912,Home & Kitchen,Brand12,4389.42,2024-03-01
+P11913,Sports Item 1913,Sports,Brand50,4981.85,2024-01-12
+P11914,Beauty Item 1914,Beauty,Brand22,1873.13,2025-04-16
+P11915,Apparel Item 1915,Apparel,Brand198,2270.62,2022-10-24
+P11916,Beauty Item 1916,Beauty,Brand2,3624.25,2022-04-25
+P11917,Grocery Item 1917,Grocery,Brand54,4436.67,2022-01-26
+P11918,Sports Item 1918,Sports,Brand199,2985.57,2024-08-19
+P11919,Toys Item 1919,Toys,Brand176,1988.05,2023-06-14
+P11920,Toys Item 1920,Toys,Brand27,2092.48,2024-09-03
+P11921,Beauty Item 1921,Beauty,Brand180,3493.31,2023-05-22
+P11922,Sports Item 1922,Sports,Brand19,65.93,2021-12-24
+P11923,Apparel Item 1923,Apparel,Brand7,3116.97,2023-04-03
+P11924,Sports Item 1924,Sports,Brand85,1809.69,2025-08-13
+P11925,Grocery Item 1925,Grocery,Brand19,3981.28,2025-07-10
+P11926,Apparel Item 1926,Apparel,Brand65,510.3,2022-09-13
+P11927,Grocery Item 1927,Grocery,Brand148,2961.6,2024-07-20
+P11928,Electronics Item 1928,Electronics,Brand105,2430.82,2023-08-27
+P11929,Home & Kitchen Item 1929,Home & Kitchen,Brand162,3229.51,2023-07-24
+P11930,Home & Kitchen Item 1930,Home & Kitchen,Brand81,371.03,2025-09-25
+P11931,Home & Kitchen Item 1931,Home & Kitchen,Brand173,2920.92,2025-03-01
+P11932,Beauty Item 1932,Beauty,Brand2,2829.35,2022-03-26
+P11933,Sports Item 1933,Sports,Brand159,2825.27,2025-06-22
+P11934,Toys Item 1934,Toys,Brand191,3037.26,2022-07-18
+P11935,Grocery Item 1935,Grocery,Brand180,3398.52,2025-06-03
+P11936,Electronics Item 1936,Electronics,Brand129,4034.7,2025-03-26
+P11937,Electronics Item 1937,Electronics,Brand176,1385.61,2024-02-20
+P11938,Beauty Item 1938,Beauty,Brand23,4133.99,2024-04-01
+P11939,Toys Item 1939,Toys,Brand113,2516.37,2023-09-09
+P11940,Home & Kitchen Item 1940,Home & Kitchen,Brand170,431.44,2025-08-27
+P11941,Home & Kitchen Item 1941,Home & Kitchen,Brand41,339.83,2022-11-02
+P11942,Apparel Item 1942,Apparel,Brand35,1704.48,2023-08-21
+P11943,Toys Item 1943,Toys,Brand140,3935.24,2024-03-04
+P11944,Sports Item 1944,Sports,Brand37,3553.02,2024-02-27
+P11945,Sports Item 1945,Sports,Brand187,3953.64,2022-03-13
+P11946,Electronics Item 1946,Electronics,Brand3,2610.48,2022-09-22
+P11947,Toys Item 1947,Toys,Brand143,2228.99,2025-01-13
+P11948,Grocery Item 1948,Grocery,Brand11,779.89,2025-10-19
+P11949,Beauty Item 1949,Beauty,Brand153,1674.55,2023-08-14
+P11950,Beauty Item 1950,Beauty,Brand141,2198.4,2025-05-08
+P11951,Electronics Item 1951,Electronics,Brand54,488.57,2021-10-04
+P11952,Electronics Item 1952,Electronics,Brand55,1142.03,2023-07-07
+P11953,Sports Item 1953,Sports,Brand132,3011.22,2025-01-11
+P11954,Apparel Item 1954,Apparel,Brand48,3691.53,2024-08-03
+P11955,Beauty Item 1955,Beauty,Brand65,4991.82,2024-09-27
+P11956,Grocery Item 1956,Grocery,Brand47,4668.91,2022-01-24
+P11957,Toys Item 1957,Toys,Brand146,3230.7,2025-07-10
+P11958,Toys Item 1958,Toys,Brand193,2135.18,2022-10-01
+P11959,Home & Kitchen Item 1959,Home & Kitchen,Brand166,3199.08,2022-09-30
+P11960,Grocery Item 1960,Grocery,Brand75,3938.98,2022-01-23
+P11961,Grocery Item 1961,Grocery,Brand65,635.76,2025-04-11
+P11962,Apparel Item 1962,Apparel,Brand186,2079.03,2022-07-28
+P11963,Home & Kitchen Item 1963,Home & Kitchen,Brand85,4207.02,2023-10-29
+P11964,Apparel Item 1964,Apparel,Brand172,1949.97,2022-02-25
+P11965,Apparel Item 1965,Apparel,Brand26,2880.77,2024-03-25
+P11966,Beauty Item 1966,Beauty,Brand18,2959.46,2024-09-28
+P11967,Electronics Item 1967,Electronics,Brand125,963.16,2023-04-21
+P11968,Electronics Item 1968,Electronics,Brand158,1843.07,2022-02-17
+P11969,Electronics Item 1969,Electronics,Brand178,1705.83,2022-07-21
+P11970,Apparel Item 1970,Apparel,Brand145,179.67,2022-08-26
+P11971,Electronics Item 1971,Electronics,Brand81,169.75,2023-06-05
+P11972,Apparel Item 1972,Apparel,Brand2,4166.9,2024-01-27
+P11973,Apparel Item 1973,Apparel,Brand57,1401.7,2021-11-01
+P11974,Sports Item 1974,Sports,Brand165,2614.49,2023-05-20
+P11975,Electronics Item 1975,Electronics,Brand93,1528.69,2025-01-27
+P11976,Sports Item 1976,Sports,Brand188,4706.36,2023-12-20
+P11977,Home & Kitchen Item 1977,Home & Kitchen,Brand119,1333.52,2023-05-01
+P11978,Electronics Item 1978,Electronics,Brand199,2176.8,2024-02-12
+P11979,Home & Kitchen Item 1979,Home & Kitchen,Brand142,4370.01,2025-03-21
+P11980,Apparel Item 1980,Apparel,Brand166,4217.57,2022-06-05
+P11981,Grocery Item 1981,Grocery,Brand72,971.2,2025-01-16
+P11982,Beauty Item 1982,Beauty,Brand51,4023.08,2024-05-08
+P11983,Sports Item 1983,Sports,Brand161,2318.03,2025-05-26
+P11984,Sports Item 1984,Sports,Brand20,2440.7,2025-09-21
+P11985,Toys Item 1985,Toys,Brand130,710.73,2022-04-15
+P11986,Grocery Item 1986,Grocery,Brand149,448.98,2022-08-01
+P11987,Home & Kitchen Item 1987,Home & Kitchen,Brand197,3653.3,2022-07-09
+P11988,Apparel Item 1988,Apparel,Brand10,2507.48,2022-09-26
+P11989,Electronics Item 1989,Electronics,Brand140,2212.41,2022-10-20
+P11990,Home & Kitchen Item 1990,Home & Kitchen,Brand168,3661.07,2024-12-29
+P11991,Electronics Item 1991,Electronics,Brand101,3839.29,2024-07-29
+P11992,Toys Item 1992,Toys,Brand151,836.6,2024-03-13
+P11993,Apparel Item 1993,Apparel,Brand119,3070.61,2023-01-07
+P11994,Beauty Item 1994,Beauty,Brand24,720.0,2023-08-09
+P11995,Electronics Item 1995,Electronics,Brand129,3769.31,2025-10-08
+P11996,Sports Item 1996,Sports,Brand62,3301.93,2022-05-21
+P11997,Sports Item 1997,Sports,Brand43,4785.24,2022-12-12
+P11998,Apparel Item 1998,Apparel,Brand115,391.34,2024-12-07
+P11999,Apparel Item 1999,Apparel,Brand145,332.42,2022-08-28
+P12000,Sports Item 2000,Sports,Brand38,1446.83,2021-09-21
